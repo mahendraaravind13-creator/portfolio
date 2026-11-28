@@ -1,32 +1,59 @@
 {
-  "generatedAt": "2026-11-28T07:55:29.440Z",
+  "generatedAt": "2026-11-28T20:11:21.755Z",
   "items": [
     {
-      "id": "6acd918e3339",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
+      "id": "6e1690b6807c",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-11-27T19:31:01.000Z",
-      "summary": "Article URL: https://neuralnetworksanddeeplearning.com/ Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 498 # Comments: 306"
+      "published": "2026-11-28T11:51:27.000Z",
+      "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 747 # Comments: 323"
     },
     {
-      "id": "9b67ad13d338",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "id": "1b22e6e26759",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-11-27T15:40:31.000Z",
-      "summary": "Article URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer Comments URL: https://news.ycombinator.com/item?id=50668145 Points: 503 # Comments: 260"
+      "published": "2026-11-28T11:42:26.000Z",
+      "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 891 # Comments: 371"
     },
     {
-      "id": "138e1e18872d",
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "id": "00b58e4385b8",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-11-27T08:28:08.000Z",
-      "summary": "Article URL: https://twitter.com/RealAstropulse/status/2126119408997466389 Comments URL: https://news.ycombinator.com/item?id=50664325 Points: 678 # Comments: 307"
+      "published": "2026-11-28T10:37:40.000Z",
+      "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 752 # Comments: 256"
+    },
+    {
+      "id": "c3a8b50ae7df",
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-28T03:49:21.000Z",
+      "summary": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 471 # Comments: 230"
+    },
+    {
+      "id": "db761872b666",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-28T03:19:20.000Z",
+      "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 535 # Comments: 141"
+    },
+    {
+      "id": "bcf32450cab1",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-27T23:06:29.000Z",
+      "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 559 # Comments: 195"
     },
     {
       "id": "2d7f8b4f8454",
@@ -135,15 +162,6 @@
       "category": "Developer Tools",
       "published": "2026-11-25T16:00:00.000Z",
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers."
-    },
-    {
-      "id": "01cdd83d3c55",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-25T15:16:53.000Z",
-      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50643158 Points: 421 # Comments: 260"
     },
     {
       "id": "60ccd11aa2a7",
@@ -522,24 +540,6 @@
       "category": "AI & LLMs",
       "published": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
-    },
-    {
-      "id": "ea57010167d4",
-      "title": "Visual Studio Code 1.147",
-      "url": "https://code.visualstudio.com/updates/v1_147",
-      "source": "VS Code",
-      "category": "Developer Tools",
-      "published": "2026-11-18T17:00:00.000Z",
-      "summary": "Learn what's new in Visual Studio Code 1.147"
-    },
-    {
-      "id": "4ffd1f8389a4",
-      "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
-      "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
-      "source": "Docker",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-18T14:00:00.000Z",
-      "summary": "Learn how Docker AI Governance secures agentic AI with sandbox policies, MCP tool governance, and audit visibility to support controlled AI agent workflows."
     }
   ]
 }
