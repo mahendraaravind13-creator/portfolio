@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-11-29T07:35:20.979Z",
+  "generatedAt": "2026-11-29T20:37:24.627Z",
   "items": [
+    {
+      "id": "319c1a171324",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-29T10:46:31.000Z",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 523 # Comments: 266"
+    },
+    {
+      "id": "fd87a235be2d",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-29T02:24:23.000Z",
+      "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 469 # Comments: 139"
+    },
+    {
+      "id": "31666ed83527",
+      "title": "Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action",
+      "url": "https://inside.java/2026/11/29/jvm-memory-debugging/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-11-29T00:00:00.000Z",
+      "summary": "Explore Java memory troubleshooting with heap dumps, GC logs, NMT, plus LangChain4j AI agents to diagnose issues faster, reduce downtime, and boost performance."
+    },
     {
       "id": "2d7f8b4f8454",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -389,15 +416,6 @@
       "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs."
     },
     {
-      "id": "1971f8878793",
-      "title": "JEP targeted to JDK 28: 547: Lazy Constants (4th Preview)",
-      "url": "https://inside.java/2026/11/20/jep547-target-jdk28/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-20T00:00:00.000Z",
-      "summary": "The following JEP is targeted to JDK 28: 547: Lazy Constants (Fourth Preview)"
-    },
-    {
       "id": "57728669e048",
       "title": "Introducing Tool Retrieval in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -522,24 +540,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-17T20:00:00.000Z",
       "summary": "Why you're seeing more Next.js security advisories, and what we're doing about it."
-    },
-    {
-      "id": "aa9ce3deb1b1",
-      "title": "Maintainers don't need more AI bug reports. They need fixes.",
-      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-11-17T18:29:29.000Z",
-      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half."
-    },
-    {
-      "id": "e2c93b2ad7cf",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-11-17T18:20:40.000Z",
-      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud."
     }
   ]
 }
