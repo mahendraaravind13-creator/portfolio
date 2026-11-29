@@ -1,60 +1,6 @@
 {
-  "generatedAt": "2026-11-28T20:11:21.755Z",
+  "generatedAt": "2026-11-29T07:35:20.979Z",
   "items": [
-    {
-      "id": "6e1690b6807c",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-28T11:51:27.000Z",
-      "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 747 # Comments: 323"
-    },
-    {
-      "id": "1b22e6e26759",
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-28T11:42:26.000Z",
-      "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 891 # Comments: 371"
-    },
-    {
-      "id": "00b58e4385b8",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-28T10:37:40.000Z",
-      "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 752 # Comments: 256"
-    },
-    {
-      "id": "c3a8b50ae7df",
-      "title": "Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-28T03:49:21.000Z",
-      "summary": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 471 # Comments: 230"
-    },
-    {
-      "id": "db761872b666",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-28T03:19:20.000Z",
-      "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 535 # Comments: 141"
-    },
-    {
-      "id": "bcf32450cab1",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-27T23:06:29.000Z",
-      "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 559 # Comments: 195"
-    },
     {
       "id": "2d7f8b4f8454",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -540,6 +486,60 @@
       "category": "AI & LLMs",
       "published": "2026-11-18T17:00:00.000Z",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
+    },
+    {
+      "id": "ea57010167d4",
+      "title": "Visual Studio Code 1.147",
+      "url": "https://code.visualstudio.com/updates/v1_147",
+      "source": "VS Code",
+      "category": "Developer Tools",
+      "published": "2026-11-18T17:00:00.000Z",
+      "summary": "Learn what's new in Visual Studio Code 1.147"
+    },
+    {
+      "id": "4ffd1f8389a4",
+      "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
+      "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-11-18T14:00:00.000Z",
+      "summary": "Learn how Docker AI Governance secures agentic AI with sandbox policies, MCP tool governance, and audit visibility to support controlled AI agent workflows."
+    },
+    {
+      "id": "aec5c3752a6b",
+      "title": "The Copilot harness: Building on a shared foundation",
+      "url": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness",
+      "source": "VS Code",
+      "category": "Developer Tools",
+      "published": "2026-11-18T00:00:00.000Z",
+      "summary": "Learn why VS Code is moving from the Local harness to the Copilot harness, guided by data and user feedback."
+    },
+    {
+      "id": "59bdce587758",
+      "title": "How we're using AI to make Next.js more secure",
+      "url": "https://nextjs.org/blog/how-were-using-ai-to-make-nextjs-more-secure",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-11-17T20:00:00.000Z",
+      "summary": "Why you're seeing more Next.js security advisories, and what we're doing about it."
+    },
+    {
+      "id": "aa9ce3deb1b1",
+      "title": "Maintainers don't need more AI bug reports. They need fixes.",
+      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-17T18:29:29.000Z",
+      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half."
+    },
+    {
+      "id": "e2c93b2ad7cf",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-17T18:20:40.000Z",
+      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud."
     }
   ]
 }
