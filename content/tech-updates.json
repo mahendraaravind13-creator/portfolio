@@ -1,23 +1,59 @@
 {
-  "generatedAt": "2026-11-29T20:37:24.627Z",
+  "generatedAt": "2026-11-30T08:32:35.894Z",
   "items": [
     {
-      "id": "319c1a171324",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-29T10:46:31.000Z",
-      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 523 # Comments: 266"
+      "id": "a04fc40be6a7",
+      "title": "This Week in Spring - December 1st, 2026",
+      "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-01T00:00:00.000Z",
+      "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the tour."
     },
     {
-      "id": "fd87a235be2d",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
+      "id": "b4a75c28a646",
+      "title": "From ChatMemory to the Session API in Spring AI 2.1",
+      "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-11-30T00:00:00.000Z",
+      "summary": "Spring AI: Session API | Migrating to Session Memory | Demo With Spring AI 2.1, the ChatMemory API, its repositories and the MessageChatMemoryAdvisor are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then."
+    },
+    {
+      "id": "03bf83ea5cd1",
+      "title": "JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up",
+      "url": "https://inside.java/2026/11/30/quality-heads-up/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-11-30T00:00:00.000Z",
+      "summary": "jlink strip-debug plugin now omits external native debug files from input modules."
+    },
+    {
+      "id": "1a22482e9138",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-11-29T02:24:23.000Z",
-      "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 469 # Comments: 139"
+      "published": "2026-11-29T23:02:27.000Z",
+      "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 513 # Comments: 260"
+    },
+    {
+      "id": "f85e2047fdfb",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-29T19:54:02.000Z",
+      "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 411 # Comments: 362"
+    },
+    {
+      "id": "b4134d649037",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-11-29T18:35:02.000Z",
+      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 808 # Comments: 347"
     },
     {
       "id": "31666ed83527",
@@ -263,24 +299,6 @@
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
     },
     {
-      "id": "a283193da833",
-      "title": "Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart",
-      "url": "https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": "Spring AI: Tool Call Confirmation | Session Extensions | Demo A bank support agent can look up why a mortgage payment failed. That is reading, and the model may do it on its own. Collecting the payment today moves money, and a person must approve it first. Asking \"may I?\" is the easy part. The hard part is the wait."
-    },
-    {
-      "id": "57c98ac774dd",
-      "title": "This Week in Spring - November 24th, 2026",
-      "url": "https://spring.io/blog/2026/11/24/this-week-in-spring-november-24-2026",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": "Hi, Spring fans! It’s Thanksgiving week here in the USA! Let me therefore take this time to remind you, dear community, just how grateful I am for you, and all that you do! Happy Thanksgiving to you if you celebrate! And a convivial Thursday to you if not!"
-    },
-    {
       "id": "3e9ed934dafd",
       "title": "Tutorial: Advanced Accessibility in JavaFX",
       "url": "https://inside.java/2026/11/24/advanced-a11y-javafx-tutorial/",
@@ -378,15 +396,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-23T00:00:00.000Z",
       "summary": "In this JavaOne keynote, Java Language Architect Brian Goetz takes you inside the process of evolving Java. Through examples spanning lambdas, records, pattern matching, virtual threads, etc., he explores the decisions, constraints, and tradeoffs behind features that feel like they’ve always belonged."
-    },
-    {
-      "id": "be4290fbec4e",
-      "title": "JavaOne 2027 & Java 28 Value Objects - Inside Java Newsletter",
-      "url": "https://inside.java/2026/11/21/inside-java-newsletter/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-21T00:00:00.000Z",
-      "summary": "In this edition, we share content highlights from recent events featuring the Java team and take a look at Value Objects in JDK 28. With technical articles, videos, and podcasts, there’s something for everyone."
     },
     {
       "id": "53a222836069",
@@ -531,15 +540,6 @@
       "category": "Developer Tools",
       "published": "2026-11-18T00:00:00.000Z",
       "summary": "Learn why VS Code is moving from the Local harness to the Copilot harness, guided by data and user feedback."
-    },
-    {
-      "id": "59bdce587758",
-      "title": "How we're using AI to make Next.js more secure",
-      "url": "https://nextjs.org/blog/how-were-using-ai-to-make-nextjs-more-secure",
-      "source": "Next.js",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-17T20:00:00.000Z",
-      "summary": "Why you're seeing more Next.js security advisories, and what we're doing about it."
     }
   ]
 }
