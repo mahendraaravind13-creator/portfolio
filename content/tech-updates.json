@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-30T08:32:35.894Z",
+  "generatedAt": "2026-12-01T02:18:46.412Z",
   "items": [
+    {
+      "id": "7bf28fedb3c0",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-01T01:04:14.000Z",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows."
+    },
     {
       "id": "a04fc40be6a7",
       "title": "This Week in Spring - December 1st, 2026",
@@ -9,6 +18,159 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-01T00:00:00.000Z",
       "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the tour."
+    },
+    {
+      "id": "c641562b9a5e",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-11-30T23:04:03.000Z",
+      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app's callback URL includes a fragment, remove it now"
+    },
+    {
+      "id": "e093bb0035b6",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T22:15:02.000Z",
+      "summary": ""
+    },
+    {
+      "id": "6b122db809f9",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-11-30T21:12:27.000Z",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions)."
+    },
+    {
+      "id": "fc752a80e725",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-11-30T19:59:59.000Z",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What's new"
+    },
+    {
+      "id": "a87e7ebc2e43",
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-11-30T19:41:45.000Z",
+      "summary": "We've fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned"
+    },
+    {
+      "id": "eef128703d70",
+      "title": "npm batch approval releases for staged packages",
+      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-11-30T17:36:51.000Z",
+      "summary": "npm's Staged Publishing Plans let package maintainers bundle multiple staged versions–up to one version per package–into a single grouped batch and release them together under one two-factor authentication (2FA) approval."
+    },
+    {
+      "id": "83b28f1b45d4",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-30T17:30:00.000Z",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
+    },
+    {
+      "id": "8aca65860ea3",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+    },
+    {
+      "id": "4dbb5820bd85",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T16:17:39.000Z",
+      "summary": ""
+    },
+    {
+      "id": "bb60ecb806f6",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-30T16:00:00.000Z",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead."
+    },
+    {
+      "id": "7d9b2122caf5",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T15:10:01.000Z",
+      "summary": ""
+    },
+    {
+      "id": "35b69391322d",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T15:00:00.000Z",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+    },
+    {
+      "id": "39c5aa0c0843",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T13:56:10.000Z",
+      "summary": ""
+    },
+    {
+      "id": "3032eb2f1af8",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T11:16:32.000Z",
+      "summary": ""
+    },
+    {
+      "id": "56ed04547c65",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T08:00:00.000Z",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+    },
+    {
+      "id": "42e75c4eeacc",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T00:00:00.000Z",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+    },
+    {
+      "id": "e1c113cf7eac",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-11-30T00:00:00.000Z",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
     },
     {
       "id": "b4a75c28a646",
@@ -20,6 +182,15 @@
       "summary": "Spring AI: Session API | Migrating to Session Memory | Demo With Spring AI 2.1, the ChatMemory API, its repositories and the MessageChatMemoryAdvisor are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then."
     },
     {
+      "id": "80c04cc008c5",
+      "title": "Spring Office Hours Podcast: S5E31 - Spring Boot 4.2 Release Party with Phil Webb",
+      "url": "https://spring.io/blog/2026/11/30/spring-office-hours-podcast-S5E31",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-11-30T00:00:00.000Z",
+      "summary": "Spring Boot 4.2 is here—and we’re throwing a release party to celebrate! Join Dan Vega and DaShaun Carter for a special edition of Spring Office Hours as they welcome Phil Webb, co-creator of Spring Boot, to celebrate the release of Spring Boot 4.2.0."
+    },
+    {
       "id": "03bf83ea5cd1",
       "title": "JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up",
       "url": "https://inside.java/2026/11/30/quality-heads-up/",
@@ -27,33 +198,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-30T00:00:00.000Z",
       "summary": "jlink strip-debug plugin now omits external native debug files from input modules."
-    },
-    {
-      "id": "1a22482e9138",
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-29T23:02:27.000Z",
-      "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 513 # Comments: 260"
-    },
-    {
-      "id": "f85e2047fdfb",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-29T19:54:02.000Z",
-      "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 411 # Comments: 362"
-    },
-    {
-      "id": "b4134d649037",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-11-29T18:35:02.000Z",
-      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 808 # Comments: 347"
     },
     {
       "id": "31666ed83527",
@@ -74,33 +218,6 @@
       "summary": ""
     },
     {
-      "id": "02a088434703",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-26T11:37:17.000Z",
-      "summary": ""
-    },
-    {
-      "id": "d3aa48daa62d",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-26T05:05:36.000Z",
-      "summary": ""
-    },
-    {
-      "id": "c01600d41603",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-26T00:00:00.000Z",
-      "summary": ""
-    },
-    {
       "id": "d8fe47121776",
       "title": "Decision Models in Spring AI 2.1: Yes, No, and How Sure",
       "url": "https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges",
@@ -108,15 +225,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-26T00:00:00.000Z",
       "summary": "Spring AI: Decision Models | Decision Extensions | Demo Applications often need to make decisions with a predefined set of outcomes: Is this message a jailbreak attempt? Which team should handle this support ticket? How helpful is this answer?"
-    },
-    {
-      "id": "11501138b0a2",
-      "title": "A Bootiful Podcast: Cora Iberkleid on AI, Microservices, and the Future of Software Upgrades",
-      "url": "https://spring.io/blog/2026/11/26/a-bootiful-podcast-cora-iberkleid",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-26T00:00:00.000Z",
-      "summary": "Hi, Spring fans! And Happy Thanksgiving to you, if you celebrate! I am VERY thankful for you! And today we've got an extra special episode! I'm joined by my friend and colleague and mentor Cora Iberkleid. What if AI isn’t just changing how we write code-but how we upgrade, patch, secure, and even trust it?"
     },
     {
       "id": "771364aed2d6",
@@ -135,15 +243,6 @@
       "category": "Developer Tools",
       "published": "2026-11-25T22:18:03.000Z",
       "summary": "If you haven't chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep"
-    },
-    {
-      "id": "37b5c9ba9326",
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-25T18:52:55.000Z",
-      "summary": ""
     },
     {
       "id": "a668d2c3dc32",
@@ -191,31 +290,13 @@
       "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support."
     },
     {
-      "id": "d0a3a7f662b5",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-25T10:22:09.000Z",
-      "summary": ""
-    },
-    {
       "id": "10772c21b837",
       "title": "JDK 28: New jlink Security Properties Plugin - Quality Outreach Heads-up",
       "url": "https://inside.java/2026/11/25/quality-heads-up/",
       "source": "Java (Inside Java)",
       "category": "Frameworks & Languages",
       "published": "2026-11-25T00:00:00.000Z",
-      "summary": "This Heads-Up is part of the regular communication sent to the projects involved; it covers a new jlink plugin to set security properties in custom runtimes."
-    },
-    {
-      "id": "7a13ff91f5e0",
-      "title": "More predictable notifications on GitHub.com",
-      "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-24T16:40:59.000Z",
-      "summary": "Starting December 1, 2026, we're migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity."
+      "summary": "JDK 28 adds a jlink plugin to set security properties in custom runtimes."
     },
     {
       "id": "8d6c7c64bc85",
@@ -281,24 +362,6 @@
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
-      "id": "7a6462e387eb",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "99b93f3e1098",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
-    },
-    {
       "id": "3e9ed934dafd",
       "title": "Tutorial: Advanced Accessibility in JavaFX",
       "url": "https://inside.java/2026/11/24/advanced-a11y-javafx-tutorial/",
@@ -306,33 +369,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-24T00:00:00.000Z",
       "summary": "Learn JavaFX’s advanced accessibility APIs by building an interactive seat map that exposes individual seats, selection, and availability to assistive technology."
-    },
-    {
-      "id": "1d0c151fefed",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-23T21:20:00.000Z",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
-    },
-    {
-      "id": "541e4e5d4292",
-      "title": "Issue statuses and repository boards are in public preview",
-      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-23T20:37:11.000Z",
-      "summary": "Open or closed doesn't always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what's in flight"
-    },
-    {
-      "id": "b3c4595342c9",
-      "title": "Secret scanning reduces false positives for Slack",
-      "url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-23T18:32:59.000Z",
-      "summary": "Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs"
     },
     {
       "id": "c5903c8754bb",
@@ -362,15 +398,6 @@
       "summary": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health."
     },
     {
-      "id": "cbd75850d76c",
-      "title": "Code coverage uploads now flag invalid report formats",
-      "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-23T15:28:36.000Z",
-      "summary": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn't in a supported format, the upload step fails and the"
-    },
-    {
       "id": "452141429dfc",
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
@@ -380,22 +407,13 @@
       "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS."
     },
     {
-      "id": "ebcacbb197f5",
-      "title": "Usage reports will include a user ID column starting December 1",
-      "url": "https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-23T10:29:36.000Z",
-      "summary": "Starting December 1, 2026, usage reports that include a username column will also include a user_id column next to it. Every column after username will move one position to the"
-    },
-    {
       "id": "b45f26cf4654",
       "title": "Evolving the Java Language: An Inside Perspective",
       "url": "https://inside.java/2026/11/23/evolving-java-language/",
       "source": "Java (Inside Java)",
       "category": "Frameworks & Languages",
       "published": "2026-11-23T00:00:00.000Z",
-      "summary": "In this JavaOne keynote, Java Language Architect Brian Goetz takes you inside the process of evolving Java. Through examples spanning lambdas, records, pattern matching, virtual threads, etc., he explores the decisions, constraints, and tradeoffs behind features that feel like they’ve always belonged."
+      "summary": "How problem definition, design constraints, and tradeoffs shape new Java features while preserving compatibility with existing code."
     },
     {
       "id": "53a222836069",
@@ -470,15 +488,6 @@
       "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion."
     },
     {
-      "id": "948bd5f16aa8",
-      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-19T14:00:00.000Z",
-      "summary": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks."
-    },
-    {
       "id": "0c3c8b23c6ca",
       "title": "Introducing Gemini 4 Neon",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
@@ -504,15 +513,6 @@
       "category": "AI & LLMs",
       "published": "2026-11-18T18:13:42.000Z",
       "summary": ""
-    },
-    {
-      "id": "03ca256a4adf",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-11-18T17:00:00.000Z",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
     },
     {
       "id": "ea57010167d4",
