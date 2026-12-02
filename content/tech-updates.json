@@ -1,6 +1,141 @@
 {
-  "generatedAt": "2026-12-01T02:18:46.412Z",
+  "generatedAt": "2026-12-02T02:45:25.364Z",
   "items": [
+    {
+      "id": "ac676207e95a",
+      "title": "Visual Studio Code 1.149 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_149",
+      "source": "VS Code",
+      "category": "Developer Tools",
+      "published": "2026-12-02T17:00:00.000Z",
+      "summary": "Learn what's new in Visual Studio Code 1.149 (Insiders)"
+    },
+    {
+      "id": "d66773e3a9ec",
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-01T22:10:45.000Z",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…"
+    },
+    {
+      "id": "a334cc14721f",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-01T21:10:28.000Z",
+      "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…"
+    },
+    {
+      "id": "f240d680b707",
+      "title": "The GitHub command palette, rebuilt",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-01T20:08:10.000Z",
+      "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…"
+    },
+    {
+      "id": "6807d6c4fa24",
+      "title": "Upcoming Next.js December Security Release",
+      "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-01T18:00:00.000Z",
+      "summary": "Next.js is preparing a scheduled December security release for December 15, 2026."
+    },
+    {
+      "id": "59564f37a7c5",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-01T18:00:00.000Z",
+      "summary": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time."
+    },
+    {
+      "id": "4fe4c18a1f64",
+      "title": "AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "source": "AWS",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-01T17:52:24.000Z",
+      "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control."
+    },
+    {
+      "id": "5568840391b0",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-01T17:01:46.000Z",
+      "summary": ""
+    },
+    {
+      "id": "64c64f6e043c",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-01T16:58:29.000Z",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "id": "34d5b3d67b37",
+      "title": "AWS is making a higher standard of security possible",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "source": "AWS",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-01T16:32:44.000Z",
+      "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security."
+    },
+    {
+      "id": "574d73863e27",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-01T16:30:00.000Z",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "id": "8ce253a3f85c",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-01T15:56:55.000Z",
+      "summary": ""
+    },
+    {
+      "id": "9481c9bad7bc",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-01T15:50:26.000Z",
+      "summary": ""
+    },
+    {
+      "id": "68f5336b7404",
+      "title": "Announcing Docker VMM GA",
+      "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-01T14:07:23.000Z",
+      "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs."
+    },
+    {
+      "id": "1cef5a753a8a",
+      "title": "AWS builds new paths from idea to app for developers",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "source": "AWS",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-01T03:30:48.000Z",
+      "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more."
+    },
     {
       "id": "7bf28fedb3c0",
       "title": "Post-quantum cryptography is still safe",
@@ -9,6 +144,15 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-01T01:04:14.000Z",
       "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows."
+    },
+    {
+      "id": "71822795fc94",
+      "title": "Introducing Stream-Source: Virtual-Thread Friendly Data Streaming",
+      "url": "https://spring.io/blog/2026/12/01/stream-source-announcement",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-01T00:00:00.000Z",
+      "summary": "Project Loom and virtual threads ( JEP 444 ) changed the calculus on blocking. Java applications no longer need to be async and non-blocking to scale. Simply block, and the JDK handles platform thread sharing transparently. Application code doesn't have to change. It's a win-win."
     },
     {
       "id": "a04fc40be6a7",
@@ -20,13 +164,31 @@
       "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the tour."
     },
     {
-      "id": "c641562b9a5e",
+      "id": "d5e6f1aba38b",
+      "title": "Java Next - From Valhalla to Leyden, from Babylon to Panama, from Amber to Detroit",
+      "url": "https://inside.java/2026/12/01/devoxxbelgium-java-next/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-01T00:00:00.000Z",
+      "summary": "Explore how Valhalla, Leyden, Babylon, Panama, Amber, Loom, and Detroit are shaping Java's future through language, runtime, and interoperability improvements."
+    },
+    {
+      "id": "fc0279592fd8",
+      "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+      "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+      "source": "VS Code",
+      "category": "Developer Tools",
+      "published": "2026-12-01T00:00:00.000Z",
+      "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model."
+    },
+    {
+      "id": "f7e506ad63a4",
       "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
       "source": "GitHub Changelog",
       "category": "Developer Tools",
       "published": "2026-11-30T23:04:03.000Z",
-      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app's callback URL includes a fragment, remove it now"
+      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…"
     },
     {
       "id": "e093bb0035b6",
@@ -38,45 +200,27 @@
       "summary": ""
     },
     {
-      "id": "6b122db809f9",
+      "id": "093b192836c5",
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "source": "GitHub Changelog",
       "category": "Developer Tools",
       "published": "2026-11-30T21:12:27.000Z",
       "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions)."
     },
     {
-      "id": "fc752a80e725",
+      "id": "c83d971b9a6e",
       "title": "Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "source": "GitHub Changelog",
       "category": "Developer Tools",
       "published": "2026-11-30T19:59:59.000Z",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What's new"
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable."
     },
     {
-      "id": "a87e7ebc2e43",
-      "title": "GitHub Code Quality enablement and disablement fixes",
-      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-30T19:41:45.000Z",
-      "summary": "We've fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned"
-    },
-    {
-      "id": "eef128703d70",
-      "title": "npm batch approval releases for staged packages",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-30T17:36:51.000Z",
-      "summary": "npm's Staged Publishing Plans let package maintainers bundle multiple staged versions–up to one version per package–into a single grouped batch and release them together under one two-factor authentication (2FA) approval."
-    },
-    {
-      "id": "83b28f1b45d4",
+      "id": "626298eceea6",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "source": "GitHub",
       "category": "Developer Tools",
       "published": "2026-11-30T17:30:00.000Z",
@@ -92,18 +236,9 @@
       "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
     },
     {
-      "id": "4dbb5820bd85",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T16:17:39.000Z",
-      "summary": ""
-    },
-    {
-      "id": "bb60ecb806f6",
+      "id": "93cf93685318",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "source": "GitHub",
       "category": "Developer Tools",
       "published": "2026-11-30T16:00:00.000Z",
@@ -209,24 +344,6 @@
       "summary": "Explore Java memory troubleshooting with heap dumps, GC logs, NMT, plus LangChain4j AI agents to diagnose issues faster, reduce downtime, and boost performance."
     },
     {
-      "id": "2d7f8b4f8454",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-27T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "d8fe47121776",
-      "title": "Decision Models in Spring AI 2.1: Yes, No, and How Sure",
-      "url": "https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-26T00:00:00.000Z",
-      "summary": "Spring AI: Decision Models | Decision Extensions | Demo Applications often need to make decisions with a predefined set of outcomes: Is this message a jailbreak attempt? Which team should handle this support ticket? How helpful is this answer?"
-    },
-    {
       "id": "771364aed2d6",
       "title": "Episode 76 “Java in the Age of AI” [AtA]",
       "url": "https://inside.java/podcast/76/",
@@ -234,15 +351,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-26T00:00:00.000Z",
       "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
-    },
-    {
-      "id": "c0d40e212e2d",
-      "title": "Copilot code review billing will default to the organization",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-25T22:18:03.000Z",
-      "summary": "If you haven't chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep"
     },
     {
       "id": "a668d2c3dc32",
@@ -263,18 +371,18 @@
       "summary": "Coding agents can reach more than their task needs. See how Docker AI Governance controls network, filesystem, credential, and MCP access, then test it."
     },
     {
-      "id": "c510c0910746",
+      "id": "aebda1f4858d",
       "title": "Art of play in the age of AI",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "source": "GitHub",
       "category": "Developer Tools",
       "published": "2026-11-25T16:00:00.000Z",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers."
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers."
     },
     {
-      "id": "60ccd11aa2a7",
+      "id": "722144225fec",
       "title": "How to choose the next safe step in application modernization",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "source": "GitHub",
       "category": "Developer Tools",
       "published": "2026-11-25T15:00:00.000Z",
@@ -308,13 +416,13 @@
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
     },
     {
-      "id": "cd3c9a93a00e",
+      "id": "e0139e1f7423",
       "title": "These are the gifts developers will actually want",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "source": "GitHub",
       "category": "Developer Tools",
       "published": "2026-11-24T16:00:00.000Z",
-      "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long."
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long."
     },
     {
       "id": "35284fc19263",
@@ -351,15 +459,6 @@
       "category": "AI & LLMs",
       "published": "2026-11-24T11:00:00.000Z",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
-    },
-    {
-      "id": "ec442b764e04",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "id": "3e9ed934dafd",
@@ -407,15 +506,6 @@
       "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS."
     },
     {
-      "id": "b45f26cf4654",
-      "title": "Evolving the Java Language: An Inside Perspective",
-      "url": "https://inside.java/2026/11/23/evolving-java-language/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-23T00:00:00.000Z",
-      "summary": "How problem definition, design constraints, and tradeoffs shape new Java features while preserving compatibility with existing code."
-    },
-    {
       "id": "53a222836069",
       "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
       "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
@@ -450,96 +540,6 @@
       "category": "AI & LLMs",
       "published": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
-    },
-    {
-      "id": "7de5b9ea5d58",
-      "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
-      "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
-      "source": "Docker",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-19T17:38:08.000Z",
-      "summary": "Docker publishes fixed images for both Java4Shell and the NGINX HTTP/2 in the Docker Hardened Images (DHI) catalog."
-    },
-    {
-      "id": "c3e7758a2373",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-11-19T17:00:00.000Z",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
-    },
-    {
-      "id": "c1b9965f46fa",
-      "title": "Meet the New Docker: Built to Run on Trust",
-      "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
-      "source": "Docker",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-19T17:00:00.000Z",
-      "summary": "Docker launches a new brand built on trust. Learn why Docker is evolving for AI agents, what stays the same, and how to run agents securely with Docker."
-    },
-    {
-      "id": "1359fddbf694",
-      "title": "The best things in open source are built together",
-      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion."
-    },
-    {
-      "id": "0c3c8b23c6ca",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-11-18T21:35:43.000Z",
-      "summary": ""
-    },
-    {
-      "id": "045cb3d3686a",
-      "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
-      "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
-      "source": "AWS",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-18T19:39:07.000Z",
-      "summary": "AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine learning inference, media processing, and rendering."
-    },
-    {
-      "id": "652211f5c064",
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-11-18T18:13:42.000Z",
-      "summary": ""
-    },
-    {
-      "id": "ea57010167d4",
-      "title": "Visual Studio Code 1.147",
-      "url": "https://code.visualstudio.com/updates/v1_147",
-      "source": "VS Code",
-      "category": "Developer Tools",
-      "published": "2026-11-18T17:00:00.000Z",
-      "summary": "Learn what's new in Visual Studio Code 1.147"
-    },
-    {
-      "id": "4ffd1f8389a4",
-      "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
-      "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
-      "source": "Docker",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-18T14:00:00.000Z",
-      "summary": "Learn how Docker AI Governance secures agentic AI with sandbox policies, MCP tool governance, and audit visibility to support controlled AI agent workflows."
-    },
-    {
-      "id": "aec5c3752a6b",
-      "title": "The Copilot harness: Building on a shared foundation",
-      "url": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness",
-      "source": "VS Code",
-      "category": "Developer Tools",
-      "published": "2026-11-18T00:00:00.000Z",
-      "summary": "Learn why VS Code is moving from the Local harness to the Copilot harness, guided by data and user feedback."
     }
   ]
 }
