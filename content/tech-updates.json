@@ -1,14 +1,248 @@
 {
-  "generatedAt": "2026-12-02T02:45:25.364Z",
+  "generatedAt": "2026-12-03T07:33:20.881Z",
   "items": [
     {
+      "id": "89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-03T05:01:31.000Z",
+      "summary": ""
+    },
+    {
+      "id": "8aa02c23faab",
+      "title": "A Bootiful Podcast: Vaadin's Leif Åstrand and Marcus Hellberg",
+      "url": "https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-03T00:00:00.000Z",
+      "summary": "Hi, Spring fans! At Vaadin Create 2026 in Barcelona, this episode captures a fast-paced, highly energized conversation with Vaadin's Leif Åstrand and Marcus Hellberg about the future of software development in the age of AI."
+    },
+    {
+      "id": "902bface9520",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-02T21:26:00.000Z",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 690 # Comments: 153"
+    },
+    {
+      "id": "de23576704ff",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-02T20:28:54.000Z",
+      "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 686 # Comments: 437"
+    },
+    {
+      "id": "f2921a416040",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T20:00:00.000Z",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "id": "94e1925493f4",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T20:00:00.000Z",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "id": "265a605c6901",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-02T19:24:41.000Z",
+      "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 798 # Comments: 226"
+    },
+    {
+      "id": "ed47d5ee052b",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-02T18:30:34.000Z",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work."
+    },
+    {
+      "id": "bc7498725b66",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-02T18:22:05.000Z",
+      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:"
+    },
+    {
+      "id": "ba3b08d2791f",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-02T18:00:41.000Z",
+      "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 462 # Comments: 399"
+    },
+    {
+      "id": "644af9cd41f9",
+      "title": "Native Languages in Next.js",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-02T18:00:01.000Z",
+      "summary": "Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go."
+    },
+    {
+      "id": "738411c05541",
+      "title": "Next.js 16.5",
+      "url": "https://nextjs.org/blog/next-16-5",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-02T18:00:00.000Z",
+      "summary": "Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more."
+    },
+    {
       "id": "ac676207e95a",
-      "title": "Visual Studio Code 1.149 (Insiders)",
+      "title": "Visual Studio Code 1.149",
       "url": "https://code.visualstudio.com/updates/v1_149",
       "source": "VS Code",
       "category": "Developer Tools",
       "published": "2026-12-02T17:00:00.000Z",
-      "summary": "Learn what's new in Visual Studio Code 1.149 (Insiders)"
+      "summary": "Learn what's new in Visual Studio Code 1.149"
+    },
+    {
+      "id": "10b5934d250c",
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-02T16:31:54.000Z",
+      "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…"
+    },
+    {
+      "id": "ab5c1cf7d995",
+      "title": "AWS helps agents do more with your data",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "source": "AWS",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-02T16:31:02.000Z",
+      "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale."
+    },
+    {
+      "id": "f913460d7064",
+      "title": "Usage reports now include a user ID column",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-02T16:07:21.000Z",
+      "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…"
+    },
+    {
+      "id": "622a06fa28d8",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T15:59:23.000Z",
+      "summary": ""
+    },
+    {
+      "id": "5729b9b41ece",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-02T15:52:27.000Z",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 2043 # Comments: 997"
+    },
+    {
+      "id": "9480138cb8b8",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-02T15:41:51.000Z",
+      "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 421 # Comments: 1186"
+    },
+    {
+      "id": "1892b127ca8e",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T15:06:47.000Z",
+      "summary": ""
+    },
+    {
+      "id": "91e1f7c8b0cb",
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-02T14:00:00.000Z",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows."
+    },
+    {
+      "id": "a7bb43451186",
+      "title": "pull_request_target enforcement begins December 2",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-02T13:44:10.000Z",
+      "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…"
+    },
+    {
+      "id": "97eeb16efc6f",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T08:00:00.000Z",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+    },
+    {
+      "id": "a7ba952ed867",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T01:05:00.000Z",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "id": "257bab04e1f6",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T00:00:00.000Z",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+    },
+    {
+      "id": "f9f78bf75028",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T00:00:00.000Z",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+    },
+    {
+      "id": "d477ee79a8a9",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-02T00:00:00.000Z",
+      "summary": ""
     },
     {
       "id": "d66773e3a9ec",
@@ -27,15 +261,6 @@
       "category": "Developer Tools",
       "published": "2026-12-01T21:10:28.000Z",
       "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…"
-    },
-    {
-      "id": "f240d680b707",
-      "title": "The GitHub command palette, rebuilt",
-      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-01T20:08:10.000Z",
-      "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…"
     },
     {
       "id": "6807d6c4fa24",
@@ -90,24 +315,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-01T16:32:44.000Z",
       "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security."
-    },
-    {
-      "id": "574d73863e27",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-01T16:30:00.000Z",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
-    },
-    {
-      "id": "8ce253a3f85c",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-01T15:56:55.000Z",
-      "summary": ""
     },
     {
       "id": "9481c9bad7bc",
@@ -182,15 +389,6 @@
       "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model."
     },
     {
-      "id": "f7e506ad63a4",
-      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-30T23:04:03.000Z",
-      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…"
-    },
-    {
       "id": "e093bb0035b6",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -198,24 +396,6 @@
       "category": "AI & LLMs",
       "published": "2026-11-30T22:15:02.000Z",
       "summary": ""
-    },
-    {
-      "id": "093b192836c5",
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-30T21:12:27.000Z",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions)."
-    },
-    {
-      "id": "c83d971b9a6e",
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-11-30T19:59:59.000Z",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable."
     },
     {
       "id": "626298eceea6",
@@ -245,15 +425,6 @@
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead."
     },
     {
-      "id": "7d9b2122caf5",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T15:10:01.000Z",
-      "summary": ""
-    },
-    {
       "id": "35b69391322d",
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -263,51 +434,6 @@
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
     },
     {
-      "id": "39c5aa0c0843",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T13:56:10.000Z",
-      "summary": ""
-    },
-    {
-      "id": "3032eb2f1af8",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T11:16:32.000Z",
-      "summary": ""
-    },
-    {
-      "id": "56ed04547c65",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
-    },
-    {
-      "id": "42e75c4eeacc",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T00:00:00.000Z",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-    },
-    {
-      "id": "e1c113cf7eac",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-30T00:00:00.000Z",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
-    },
-    {
       "id": "b4a75c28a646",
       "title": "From ChatMemory to the Session API in Spring AI 2.1",
       "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
@@ -315,15 +441,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-11-30T00:00:00.000Z",
       "summary": "Spring AI: Session API | Migrating to Session Memory | Demo With Spring AI 2.1, the ChatMemory API, its repositories and the MessageChatMemoryAdvisor are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then."
-    },
-    {
-      "id": "80c04cc008c5",
-      "title": "Spring Office Hours Podcast: S5E31 - Spring Boot 4.2 Release Party with Phil Webb",
-      "url": "https://spring.io/blog/2026/11/30/spring-office-hours-podcast-S5E31",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-30T00:00:00.000Z",
-      "summary": "Spring Boot 4.2 is here—and we’re throwing a release party to celebrate! Join Dan Vega and DaShaun Carter for a special edition of Spring Office Hours as they welcome Phil Webb, co-creator of Spring Boot, to celebrate the release of Spring Boot 4.2.0."
     },
     {
       "id": "03bf83ea5cd1",
@@ -423,123 +540,6 @@
       "category": "Developer Tools",
       "published": "2026-11-24T16:00:00.000Z",
       "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long."
-    },
-    {
-      "id": "35284fc19263",
-      "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
-      "source": "AWS",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-24T15:39:59.000Z",
-      "summary": "Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight years. Last week the limit doubled, and in the same week Lambda learned to run on GPUs and gave"
-    },
-    {
-      "id": "dd94f7af62fb",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-11-24T13:07:53.000Z",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
-    },
-    {
-      "id": "3c6728c1bfd1",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-24T13:00:00.000Z",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "id": "f3aa9260f109",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-11-24T11:00:00.000Z",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
-    },
-    {
-      "id": "3e9ed934dafd",
-      "title": "Tutorial: Advanced Accessibility in JavaFX",
-      "url": "https://inside.java/2026/11/24/advanced-a11y-javafx-tutorial/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": "Learn JavaFX’s advanced accessibility APIs by building an interactive seat map that exposes individual seats, selection, and availability to assistive technology."
-    },
-    {
-      "id": "c5903c8754bb",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-11-23T17:00:00.000Z",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
-    },
-    {
-      "id": "9dddeb89e408",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-11-23T16:59:40.000Z",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
-    },
-    {
-      "id": "17c082550a2d",
-      "title": "Kubernetes v1.38 Sneak Peek",
-      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-      "source": "Kubernetes",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-23T16:00:00.000Z",
-      "summary": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health."
-    },
-    {
-      "id": "452141429dfc",
-      "title": "Probing DNS at Cloudflare",
-      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-23T14:00:00.000Z",
-      "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS."
-    },
-    {
-      "id": "53a222836069",
-      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-      "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-20T20:24:38.000Z",
-      "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap."
-    },
-    {
-      "id": "9cc860f8d2c5",
-      "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-      "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-20T20:00:45.000Z",
-      "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release."
-    },
-    {
-      "id": "2e07f6ca0216",
-      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-      "url": "https://blog.cloudflare.com/nginx2root/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-11-20T01:58:29.000Z",
-      "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs."
-    },
-    {
-      "id": "57728669e048",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-11-19T18:00:00.000Z",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
     }
   ]
 }
