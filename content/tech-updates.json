@@ -1,14 +1,59 @@
 {
-  "generatedAt": "2026-12-04T07:59:32.341Z",
+  "generatedAt": "2026-12-04T20:55:32.126Z",
   "items": [
     {
-      "id": "d7c31a933606",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-04T02:12:12.000Z",
-      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 567 # Comments: 127"
+      "id": "58129e91011e",
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "source": "TypeScript",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-04T18:47:44.000Z",
+      "summary": "Today we're excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let's take a look at what's new in TypeScript 7.1! What's New Since the Beta? Since TypeScript 7.1 Beta, we've shipped a number of additions, refinements, and performance improvements."
+    },
+    {
+      "id": "82ef4f3cd095",
+      "title": "Docker and the move to post-quantum cryptography",
+      "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-04T18:07:50.000Z",
+      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work."
+    },
+    {
+      "id": "81a48f5fa886",
+      "title": "Repository code coverage view is now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-04T18:06:45.000Z",
+      "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…"
+    },
+    {
+      "id": "9d2088865661",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "id": "294380d1fa5d",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-04T15:30:06.000Z",
+      "summary": ""
+    },
+    {
+      "id": "3d0d6af7e988",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-04T09:57:29.000Z",
+      "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…"
     },
     {
       "id": "b0122dfe1eb7",
@@ -18,15 +63,6 @@
       "category": "Developer Tools",
       "published": "2026-12-04T01:29:34.000Z",
       "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l…"
-    },
-    {
-      "id": "6adc200fb4c4",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-04T00:55:48.000Z",
-      "summary": "Author here."
     },
     {
       "id": "713344c5ee26",
@@ -47,6 +83,24 @@
       "summary": ""
     },
     {
+      "id": "8f44cc31907a",
+      "title": "Managed Secrets with Spring Vault revisited",
+      "url": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-04T00:00:00.000Z",
+      "summary": "Managing Secrets with Vault was our first blog post on how Vault helps to manage secrets at scale. Here we are again, 10 years later. This blog post is first of two parts on managed secrets and managed certificates, a topic that looked rather innocent when we started writing."
+    },
+    {
+      "id": "e203a407005d",
+      "title": "JEP targeted to JDK 28: 548: Vector API (13th Incubator)",
+      "url": "https://inside.java/2026/12/04/jep548-target-jdk28/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-04T00:00:00.000Z",
+      "summary": "The following JEP is targeted to JDK 28: 548: Vector API (13th Incubator)"
+    },
+    {
       "id": "091dc7ed3810",
       "title": "Copilot code review: Dependency vulnerability and license compliance scans",
       "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
@@ -65,24 +119,6 @@
       "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation."
     },
     {
-      "id": "0f31db0be004",
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-03T20:05:47.000Z",
-      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…"
-    },
-    {
-      "id": "7a1fb5cf2686",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-03T18:29:02.000Z",
-      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 403 # Comments: 70"
-    },
-    {
       "id": "cc1f9018dde7",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -92,33 +128,6 @@
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
     },
     {
-      "id": "27013ee30fa1",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-03T17:32:51.000Z",
-      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 868 # Comments: 219"
-    },
-    {
-      "id": "82167a400b8f",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-03T17:20:53.000Z",
-      "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 819 # Comments: 273"
-    },
-    {
-      "id": "d1f734b58091",
-      "title": "SHA-256 Git repositories are now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-03T17:11:20.000Z",
-      "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r…"
-    },
-    {
       "id": "37e2b0d2c2bf",
       "title": "The latest AI news we announced in November 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
@@ -126,15 +135,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-03T17:00:00.000Z",
       "summary": "Here are Google’s latest AI updates from November 2026"
-    },
-    {
-      "id": "28f674e0985d",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-03T16:37:44.000Z",
-      "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 422 # Comments: 131"
     },
     {
       "id": "c794660dc50f",
@@ -308,15 +308,6 @@
       "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows."
     },
     {
-      "id": "97eeb16efc6f",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-02T08:00:00.000Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
-    },
-    {
       "id": "d477ee79a8a9",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
@@ -380,15 +371,6 @@
       "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security."
     },
     {
-      "id": "9481c9bad7bc",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-01T15:50:26.000Z",
-      "summary": ""
-    },
-    {
       "id": "68f5336b7404",
       "title": "Announcing Docker VMM GA",
       "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
@@ -423,15 +405,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-01T00:00:00.000Z",
       "summary": "Project Loom and virtual threads ( JEP 444 ) changed the calculus on blocking. Java applications no longer need to be async and non-blocking to scale. Simply block, and the JDK handles platform thread sharing transparently. Application code doesn't have to change. It's a win-win."
-    },
-    {
-      "id": "a04fc40be6a7",
-      "title": "This Week in Spring - December 1st, 2026",
-      "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-01T00:00:00.000Z",
-      "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the tour."
     },
     {
       "id": "d5e6f1aba38b",
@@ -540,6 +513,33 @@
       "category": "Developer Tools",
       "published": "2026-11-25T16:00:00.000Z",
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers."
+    },
+    {
+      "id": "722144225fec",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-25T15:00:00.000Z",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill."
+    },
+    {
+      "id": "04a02898d890",
+      "title": "Introducing Search for Agents",
+      "url": "https://blog.cloudflare.com/search-for-agents/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-11-25T14:00:00.000Z",
+      "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support."
+    },
+    {
+      "id": "8d6c7c64bc85",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-11-24T16:00:00.000Z",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
     }
   ]
 }
