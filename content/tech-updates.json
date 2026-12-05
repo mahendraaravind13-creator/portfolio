@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-04T20:55:32.126Z",
+  "generatedAt": "2026-12-05T07:55:05.535Z",
   "items": [
+    {
+      "id": "72ffffecef72",
+      "title": "Billing contact email verification is now available",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-04T23:13:59.000Z",
+      "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit…"
+    },
+    {
+      "id": "61748177362d",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-04T22:59:55.000Z",
+      "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected."
+    },
+    {
+      "id": "f893089fc8a5",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-04T22:38:42.000Z",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…"
+    },
+    {
+      "id": "171e9c3c3280",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-04T20:53:47.000Z",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026."
+    },
     {
       "id": "58129e91011e",
       "title": "Announcing TypeScript 7.1 RC",
@@ -56,22 +92,13 @@
       "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…"
     },
     {
-      "id": "b0122dfe1eb7",
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-04T01:29:34.000Z",
-      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l…"
-    },
-    {
-      "id": "713344c5ee26",
-      "title": "Pull request Overview updates for comments and reviews",
-      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-04T00:30:02.000Z",
-      "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page."
+      "id": "6c7d117aaa8b",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-04T00:00:00.000Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
       "id": "dbb2285f26a4",
@@ -99,24 +126,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-04T00:00:00.000Z",
       "summary": "The following JEP is targeted to JDK 28: 548: Vector API (13th Incubator)"
-    },
-    {
-      "id": "091dc7ed3810",
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-03T23:47:58.000Z",
-      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change."
-    },
-    {
-      "id": "b52f5bf2831f",
-      "title": "Focused issue timeline in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-03T20:26:56.000Z",
-      "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation."
     },
     {
       "id": "cc1f9018dde7",
@@ -234,15 +243,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-02T20:00:00.000Z",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "id": "94e1925493f4",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-02T20:00:00.000Z",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
     },
     {
       "id": "ed47d5ee052b",
