@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:35:20.076Z",
+  "generatedAt": "2026-12-06T07:41:24.119Z",
   "items": [
     {
       "id": "e60e38ec0b08",
@@ -8,25 +8,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-05T17:22:31.000Z",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 500 # Comments: 419"
-    },
-    {
-      "id": "6fb3a0fe553a",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-05T12:51:07.000Z",
-      "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 445 # Comments: 223"
-    },
-    {
-      "id": "97b75efaaf2a",
-      "title": "Your Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-05T10:41:53.000Z",
-      "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 915 # Comments: 410"
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1066 # Comments: 720"
     },
     {
       "id": "819f28e69b8a",
@@ -36,24 +18,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-05T09:00:00.000Z",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-    },
-    {
-      "id": "4664779bd9a6",
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-05T08:00:58.000Z",
-      "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 570 # Comments: 344"
-    },
-    {
-      "id": "0994248539d0",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-05T06:44:19.000Z",
-      "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 701 # Comments: 339"
     },
     {
       "id": "d6b208ac2df0",
@@ -144,6 +108,15 @@
       "category": "AI & LLMs",
       "published": "2026-12-04T15:30:06.000Z",
       "summary": ""
+    },
+    {
+      "id": "a4388f9e4939",
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-04T14:55:21.000Z",
+      "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 420 # Comments: 43"
     },
     {
       "id": "3d0d6af7e988",
@@ -540,6 +513,33 @@
       "category": "Developer Tools",
       "published": "2026-11-25T17:00:00.000Z",
       "summary": "Learn what's new in Visual Studio Code 1.148"
+    },
+    {
+      "id": "a57ef6829b06",
+      "title": "Prove your AI agent guardrails work",
+      "url": "https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-11-25T16:57:00.000Z",
+      "summary": "Coding agents can reach more than their task needs. See how Docker AI Governance controls network, filesystem, credential, and MCP access, then test it."
+    },
+    {
+      "id": "aebda1f4858d",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-25T16:00:00.000Z",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers."
+    },
+    {
+      "id": "722144225fec",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-11-25T15:00:00.000Z",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill."
     }
   ]
 }
