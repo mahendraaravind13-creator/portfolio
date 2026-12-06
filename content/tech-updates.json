@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-06T07:41:24.119Z",
+  "generatedAt": "2026-12-06T20:37:02.903Z",
   "items": [
-    {
-      "id": "e60e38ec0b08",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-05T17:22:31.000Z",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1066 # Comments: 720"
-    },
     {
       "id": "819f28e69b8a",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -108,15 +99,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-04T15:30:06.000Z",
       "summary": ""
-    },
-    {
-      "id": "a4388f9e4939",
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-04T14:55:21.000Z",
-      "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 420 # Comments: 43"
     },
     {
       "id": "3d0d6af7e988",
@@ -540,6 +522,24 @@
       "category": "Developer Tools",
       "published": "2026-11-25T15:00:00.000Z",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill."
+    },
+    {
+      "id": "04a02898d890",
+      "title": "Introducing Search for Agents",
+      "url": "https://blog.cloudflare.com/search-for-agents/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-11-25T14:00:00.000Z",
+      "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support."
+    },
+    {
+      "id": "8d6c7c64bc85",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-11-24T16:00:00.000Z",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
     }
   ]
 }
