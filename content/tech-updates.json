@@ -1,6 +1,222 @@
 {
-  "generatedAt": "2026-12-10T03:12:09.917Z",
+  "generatedAt": "2026-12-10T22:54:22.499Z",
   "items": [
+    {
+      "id": "55d125d93b23",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-10T22:01:44.000Z",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing."
+    },
+    {
+      "id": "502e80a538e4",
+      "title": "Issue statuses and repository boards preview improvements",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-10T19:43:04.000Z",
+      "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback."
+    },
+    {
+      "id": "a17f8b3538be",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-10T19:34:24.000Z",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview."
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T19:15:09.000Z",
+      "summary": ""
+    },
+    {
+      "id": "6e0c6d0e95f8",
+      "title": "Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-10T18:37:50.000Z",
+      "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…"
+    },
+    {
+      "id": "a565b8592d6a",
+      "title": "How Next.js makes your apps safer, faster, and better with every release",
+      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-10T18:00:00.000Z",
+      "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
+    },
+    {
+      "id": "0cac06b68588",
+      "title": "View and remove organization access to your npm packages",
+      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-10T17:57:14.000Z",
+      "summary": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante…"
+    },
+    {
+      "id": "1e0058fde12f",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-10T17:56:49.000Z",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you."
+    },
+    {
+      "id": "4cccde66b211",
+      "title": "Image generation in GitHub Copilot is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-10T17:42:01.000Z",
+      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available."
+    },
+    {
+      "id": "1bfd07aab824",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T17:06:40.000Z",
+      "summary": ""
+    },
+    {
+      "id": "d6611e3edd57",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T17:00:00.000Z",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    {
+      "id": "6f49eb95de11",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T17:00:00.000Z",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "id": "e3583bb0345f",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T17:00:00.000Z",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "id": "3f30a6934e72",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T16:00:00.000Z",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    {
+      "id": "cf110853a2fa",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T15:05:52.000Z",
+      "summary": ""
+    },
+    {
+      "id": "6038bf24f14a",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T15:00:00.000Z",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "id": "c337fb3dbd46",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-10T14:02:57.000Z",
+      "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos."
+    },
+    {
+      "id": "26704865ba4f",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T14:00:00.000Z",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "id": "99d45dc42a27",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-10T14:00:00.000Z",
+      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect."
+    },
+    {
+      "id": "59e896b56ef6",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T13:59:25.000Z",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "id": "869e6acd58c4",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T12:00:00.000Z",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "id": "8eb2d8d2a437",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-10T10:00:00.000Z",
+      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet."
+    },
+    {
+      "id": "2a964702e794",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T09:18:08.000Z",
+      "summary": ""
+    },
+    {
+      "id": "f21ee4ef23ad",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T08:00:00.000Z",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+    },
     {
       "id": "b25cf17518b7",
       "title": "GitHub availability report: November 2026",
@@ -11,13 +227,67 @@
       "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services."
     },
     {
-      "id": "8fa1fce62a4a",
-      "title": "Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "source": "GitHub Changelog",
+      "id": "349bca1a08cc",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "f213d469e569",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "3b535143f8aa",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "bfb9548c7692",
+      "title": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development",
+      "url": "https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": "Patrick Chanezon joins the show to unpack Microsoft’s big AI bet: a full-stack platform for the age of agents, from Azure infrastructure and multi-model routing to Microsoft IQ, security, and sovereign cloud."
+    },
+    {
+      "id": "65dae2b6450c",
+      "title": "Managed Certificates with Spring Vault",
+      "url": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": "This is the second part of our two-part series on managed secrets and managed certificates, a topic that looked rather innocent when we started writing. This part covers managed certificates and how they lower overall complexity, putting complex-sounding concepts to use with code that looks boring."
+    },
+    {
+      "id": "e350eb87e6c2",
+      "title": "Big Runtimes Make Efficient Programs",
+      "url": "https://inside.java/2026/12/10/devoxxbelgium-big-runtimes-efficient-program/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": "How big, sophisticated runtimes improve program efficiency and why the tradeoffs between convenience and performance are more complex than they first appear."
+    },
+    {
+      "id": "72a68fe16962",
+      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
+      "url": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
+      "source": "VS Code",
       "category": "Developer Tools",
-      "published": "2026-12-09T22:36:10.000Z",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting."
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary": "How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one."
     },
     {
       "id": "ede7fc8631d5",
@@ -29,15 +299,6 @@
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
     },
     {
-      "id": "fb3aef2c67cb",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-09T21:16:45.000Z",
-      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 421 # Comments: 223"
-    },
-    {
       "id": "771388c1de13",
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -45,33 +306,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-09T20:27:24.000Z",
       "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale."
-    },
-    {
-      "id": "01e446e724c0",
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-09T19:55:07.000Z",
-      "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 429 # Comments: 151"
-    },
-    {
-      "id": "4fd2cc89ad01",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-09T19:14:53.000Z",
-      "summary": ""
-    },
-    {
-      "id": "5f4091683812",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-09T18:43:50.000Z",
-      "summary": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 714 # Comments: 395"
     },
     {
       "id": "6f38421ab656",
@@ -83,15 +317,6 @@
       "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself."
     },
     {
-      "id": "8c04a1104380",
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-09T18:16:47.000Z",
-      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 812 # Comments: 301"
-    },
-    {
       "id": "550e879ddd76",
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -101,15 +326,6 @@
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     },
     {
-      "id": "ea9365aaf40a",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-09T17:04:49.000Z",
-      "summary": ""
-    },
-    {
       "id": "9ca8b522ff15",
       "title": "12 years of the GitHub Security Bug Bounty program",
       "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
@@ -117,15 +333,6 @@
       "category": "Developer Tools",
       "published": "2026-12-09T17:01:50.000Z",
       "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together."
-    },
-    {
-      "id": "0c723064f3e2",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-09T17:01:47.000Z",
-      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 423 # Comments: 146"
     },
     {
       "id": "3c6f4e392762",
@@ -164,15 +371,6 @@
       "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands."
     },
     {
-      "id": "fb9cf41af9f4",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-09T14:59:58.000Z",
-      "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 496 # Comments: 167"
-    },
-    {
       "id": "2ac1d5cf1ca8",
       "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
       "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
@@ -189,24 +387,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-09T14:00:00.000Z",
       "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report."
-    },
-    {
-      "id": "e76431827bf2",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-09T09:00:00.000Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-      "id": "26005cd2c688",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-09T00:00:00.000Z",
-      "summary": ""
     },
     {
       "id": "2a743be68a4d",
@@ -236,42 +416,6 @@
       "summary": "OpenJDK Quality Outreach December 2026 Newsletter"
     },
     {
-      "id": "1dc7e3cfdd23",
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-08T22:21:55.000Z",
-      "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a…"
-    },
-    {
-      "id": "fc52e55b6af7",
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-08T21:56:45.000Z",
-      "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit…"
-    },
-    {
-      "id": "7a54ac3fc8a9",
-      "title": "Manage custom pattern dry runs via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-08T21:56:25.000Z",
-      "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API."
-    },
-    {
-      "id": "5390ccb451a0",
-      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-08T21:48:06.000Z",
-      "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies."
-    },
-    {
       "id": "170c13f7447a",
       "title": "Secure your repository in two minutes with gh secure",
       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
@@ -281,42 +425,6 @@
       "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass."
     },
     {
-      "id": "7f54199f24ce",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T20:06:21.000Z",
-      "summary": ""
-    },
-    {
-      "id": "c0e2cfbd71a9",
-      "title": "New Lightfield detector, fewer Google false positives",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-08T19:32:08.000Z",
-      "summary": "This update expands secret scanning's detection coverage:"
-    },
-    {
-      "id": "1070e61b012f",
-      "title": "Making sites using Cloudflare easier to find",
-      "url": "https://blog.cloudflare.com/ai-discovery/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-08T19:06:08.000Z",
-      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare."
-    },
-    {
-      "id": "32a73805d662",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T18:00:00.000Z",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
       "id": "c47852bc8e5c",
       "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
       "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
@@ -324,24 +432,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-08T18:00:00.000Z",
       "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need."
-    },
-    {
-      "id": "6beea8712156",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T17:00:00.000Z",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
-    },
-    {
-      "id": "2539737451c2",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T17:00:00.000Z",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
     },
     {
       "id": "00e8920eed20",
@@ -362,51 +452,6 @@
       "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo."
     },
     {
-      "id": "cc87b25e8611",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T08:00:00.000Z",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-      "id": "9d8294588bf0",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T05:00:00.000Z",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
-      "id": "58b934a41ffd",
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-08T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "893b74298f9d",
-      "title": "Fullstack rendering with Spring and Compose HTML",
-      "url": "https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-08T00:00:00.000Z",
-      "summary": "In the last few months, I have been exploring a new way to render web pages in Spring applications with Compose HTML in collaboration with JetBrains, who recently shared their side of the story in the Exploring Compose HTML for Server-Side Rendering blog post."
-    },
-    {
-      "id": "fefa7d5fa48c",
-      "title": "This Week in Spring - December 8th, 2026",
-      "url": "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-08T00:00:00.000Z",
-      "summary": "Hi, Spring fans! I’m in beautiful Brisbane for the amazing YOW! show. It’s summertime here in the southern hemisphere, so the experience is doubly great: fantastic content indoors and great fun outdoors."
-    },
-    {
       "id": "085481b92179",
       "title": "Python 3.15.3 and 3.14.11 are out",
       "url": "https://blog.python.org/2026/12/python-3153-31411/",
@@ -425,15 +470,6 @@
       "summary": "JDK 28 discontinues the preview of primitive patterns and removes the feature, which was first previewed in JDK 23."
     },
     {
-      "id": "be4a6b22ba43",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-07T18:00:00.000Z",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
-    },
-    {
       "id": "ae983e40907f",
       "title": "How to use Docker Sandboxes with Zed and Claude Code",
       "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
@@ -450,15 +486,6 @@
       "category": "Developer Tools",
       "published": "2026-12-07T16:54:29.000Z",
       "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
-    },
-    {
-      "id": "40bcf391c440",
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-07T00:00:00.000Z",
-      "summary": ""
     },
     {
       "id": "d6b208ac2df0",
@@ -497,24 +524,6 @@
       "summary": "The following JEP is targeted to JDK 28: 548: Vector API (13th Incubator)"
     },
     {
-      "id": "cc1f9018dde7",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-03T18:00:00.000Z",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
-    },
-    {
-      "id": "0ab6bb69cccb",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-03T12:13:29.000Z",
-      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027."
-    },
-    {
       "id": "e21ecf93c764",
       "title": "Handling Irreducibility in a Just-in-Time Compiler",
       "url": "https://inside.java/2026/12/03/irreducibility-in-jit/",
@@ -522,15 +531,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-03T00:00:00.000Z",
       "summary": "This article discusses a thesis on how to handle irreducible control flow in the JVM's C2 compiler."
-    },
-    {
-      "id": "ed47d5ee052b",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-02T18:30:34.000Z",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work."
     },
     {
       "id": "644af9cd41f9",
