@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-14T14:17:23.765Z",
+  "generatedAt": "2026-12-15T14:00:26.949Z",
   "items": [
+    {
+      "id": "63d848b91873",
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "source": "VS Code",
+      "category": "Developer Tools",
+      "published": "2026-12-15T17:00:00.000Z",
+      "summary": "Learn what's new in Visual Studio Code 1.151"
+    },
+    {
+      "id": "91f25bb73689",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T21:49:44.000Z",
+      "summary": ""
+    },
+    {
+      "id": "2693b236a285",
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-14T20:10:38.000Z",
+      "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…"
+    },
+    {
+      "id": "596894ac2d3e",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T20:00:00.000Z",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "id": "d0687ad5772f",
+      "title": "Package firewall now supports Python packages",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-14T18:23:16.000Z",
+      "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages."
+    },
+    {
+      "id": "250fe17bbcbb",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T18:00:00.000Z",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "id": "6b47347d51fb",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T18:00:00.000Z",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "id": "67dcb1748023",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-14T17:16:25.000Z",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact."
+    },
+    {
+      "id": "054d6d4f70f5",
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "source": "AWS",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-14T16:30:02.000Z",
+      "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent."
+    },
     {
       "id": "958916374fe5",
       "title": "Programmable Flow Protection is now generally available",
@@ -11,22 +92,40 @@
       "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
     },
     {
-      "id": "1f8e1fd86fa0",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-14T12:40:17.000Z",
-      "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 451 # Comments: 206"
+      "id": "763f7b94f118",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T12:00:00.000Z",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
     },
     {
-      "id": "e7d93eb0202b",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-14T11:52:31.000Z",
-      "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 620 # Comments: 83"
+      "id": "b14c2b6f4293",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T00:00:00.000Z",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+    },
+    {
+      "id": "9c6dcac455d4",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-14T00:00:00.000Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+    },
+    {
+      "id": "a4c73d395d72",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "url": "https://blog.python.org/2026/12/abi3t/",
+      "source": "Python",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-14T00:00:00.000Z",
+      "summary": ""
     },
     {
       "id": "79b4bfcd2966",
@@ -36,42 +135,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-14T00:00:00.000Z",
       "summary": "Come hear the details of what’s new in Leyden and what’s in the pipeline."
-    },
-    {
-      "id": "b4412a361374",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-13T23:31:19.000Z",
-      "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 542 # Comments: 143"
-    },
-    {
-      "id": "d3f217c09bf6",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-13T19:39:58.000Z",
-      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 622 # Comments: 299"
-    },
-    {
-      "id": "c2d1c84be267",
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-13T14:28:14.000Z",
-      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 582 # Comments: 277"
-    },
-    {
-      "id": "3b69687c43d8",
-      "title": "Ask HN: Best podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-13T13:22:22.000Z",
-      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 416 # Comments: 466"
     },
     {
       "id": "8cdd2b0beb50",
@@ -101,15 +164,6 @@
       "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…"
     },
     {
-      "id": "a0beaac744c1",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-11T19:00:00.000Z",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    },
-    {
       "id": "21edf935ab9d",
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
@@ -135,15 +189,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-11T14:00:00.000Z",
       "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned."
-    },
-    {
-      "id": "e9e709dd7903",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-11T00:00:00.000Z",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
     },
     {
       "id": "51f2b3cffcab",
@@ -182,15 +227,6 @@
       "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback."
     },
     {
-      "id": "a17f8b3538be",
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-10T19:34:24.000Z",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview."
-    },
-    {
       "id": "d144f5d457de",
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -198,15 +234,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-10T19:15:09.000Z",
       "summary": ""
-    },
-    {
-      "id": "6e0c6d0e95f8",
-      "title": "Issue artifacts are now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-10T18:37:50.000Z",
-      "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…"
     },
     {
       "id": "a565b8592d6a",
@@ -272,15 +299,6 @@
       "summary": ""
     },
     {
-      "id": "6038bf24f14a",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T15:00:00.000Z",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
       "id": "c337fb3dbd46",
       "title": "What we learned from scaling Git to 40 million repos in 3 months",
       "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
@@ -288,15 +306,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-10T14:02:57.000Z",
       "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos."
-    },
-    {
-      "id": "26704865ba4f",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T14:00:00.000Z",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
     },
     {
       "id": "99d45dc42a27",
@@ -317,24 +326,6 @@
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
     },
     {
-      "id": "869e6acd58c4",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T12:00:00.000Z",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-    },
-    {
-      "id": "8eb2d8d2a437",
-      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-10T10:00:00.000Z",
-      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet."
-    },
-    {
       "id": "2a964702e794",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -344,15 +335,6 @@
       "summary": ""
     },
     {
-      "id": "f21ee4ef23ad",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T08:00:00.000Z",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
       "id": "b25cf17518b7",
       "title": "GitHub availability report: November 2026",
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
@@ -360,15 +342,6 @@
       "category": "Developer Tools",
       "published": "2026-12-10T01:36:41.000Z",
       "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services."
-    },
-    {
-      "id": "349bca1a08cc",
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T00:00:00.000Z",
-      "summary": ""
     },
     {
       "id": "bfb9548c7692",
@@ -540,6 +513,33 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-08T00:00:00.000Z",
       "summary": "JDK 28 discontinues the preview of primitive patterns and removes the feature, which was first previewed in JDK 23."
+    },
+    {
+      "id": "ae983e40907f",
+      "title": "How to use Docker Sandboxes with Zed and Claude Code",
+      "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-07T17:09:52.000Z",
+      "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker."
+    },
+    {
+      "id": "0d5f0719e6b2",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-07T16:54:29.000Z",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
+    },
+    {
+      "id": "d6b208ac2df0",
+      "title": "Everything Great in JDK 28 - Inside Java Newscast #118",
+      "url": "https://inside.java/newscast/118/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-05T00:00:00.000Z",
+      "summary": "JDK entered ramp-down phase 1 a few days ago, which means its feature set is now frozen, so lets go over every major new addition"
     }
   ]
 }
