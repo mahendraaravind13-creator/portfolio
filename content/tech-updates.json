@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-16T08:39:18.128Z",
+  "generatedAt": "2026-12-16T21:08:29.881Z",
   "items": [
+    {
+      "id": "1b0d3f6ab7d7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T20:03:38.000Z",
+      "summary": ""
+    },
+    {
+      "id": "4015b3cb56ff",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-16T19:42:21.000Z",
+      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…"
+    },
+    {
+      "id": "f3c823453d69",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-16T17:31:44.000Z",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day."
+    },
+    {
+      "id": "f2271f3f7f5d",
+      "title": "MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-16T16:50:08.000Z",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview."
+    },
+    {
+      "id": "69fc2fefe470",
+      "title": "New IP ranges for GitHub Enterprise Importer",
+      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-16T16:11:41.000Z",
+      "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:"
+    },
+    {
+      "id": "486cd75f8f63",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T16:00:35.000Z",
+      "summary": ""
+    },
+    {
+      "id": "8ba0b5150a93",
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-16T14:49:35.000Z",
+      "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying…"
+    },
+    {
+      "id": "df3fca8138de",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-16T14:01:07.000Z",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+    },
+    {
+      "id": "47a3318bfdaf",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-16T14:00:00.000Z",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies."
+    },
+    {
+      "id": "b9bacbd0f5cc",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-16T14:00:00.000Z",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+    },
+    {
+      "id": "19e31c1d63ba",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T12:20:44.000Z",
+      "summary": ""
+    },
+    {
+      "id": "2b95c6403f60",
+      "title": "Weekly scheduled AI scans for repositories",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-16T11:50:25.000Z",
+      "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings…"
+    },
     {
       "id": "39f50b944522",
       "title": "Secret scanning adds detectors for Datadog and Siemens",
@@ -11,76 +119,40 @@
       "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories."
     },
     {
-      "id": "8d580650b007",
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-16T02:12:13.000Z",
-      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…"
+      "id": "bab42aca1526",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T00:00:00.000Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
     },
     {
-      "id": "8aae19edda24",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-16T00:36:57.000Z",
-      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 732 # Comments: 254"
+      "id": "4c652b419848",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T00:00:00.000Z",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
     },
     {
-      "id": "a20a939e35b4",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-16T00:26:59.000Z",
-      "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 582 # Comments: 121"
+      "id": "f258e33b5eb5",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T00:00:00.000Z",
+      "summary": ""
     },
     {
-      "id": "8c4677a18131",
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-15T21:59:30.000Z",
-      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…"
-    },
-    {
-      "id": "21a455ad16ce",
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-15T21:31:11.000Z",
-      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot."
-    },
-    {
-      "id": "48bb0f525d19",
-      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-15T21:10:27.000Z",
-      "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…"
-    },
-    {
-      "id": "025f8b29dc50",
-      "title": "GitHub Enterprise Server 3.23 is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-15T20:55:08.000Z",
-      "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:"
-    },
-    {
-      "id": "687dd7f3b688",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-15T19:14:36.000Z",
-      "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 818 # Comments: 302"
+      "id": "995e10c33d73",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-16T00:00:00.000Z",
+      "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features."
     },
     {
       "id": "c89a305ded37",
@@ -101,15 +173,6 @@
       "summary": ""
     },
     {
-      "id": "3234257a61f6",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
       "id": "4474ad40f155",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -117,6 +180,15 @@
       "category": "AI & LLMs",
       "published": "2026-12-15T18:00:00.000Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "id": "3234257a61f6",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
     },
     {
       "id": "cfa097ca476c",
@@ -155,15 +227,6 @@
       "summary": "Learn what's new in Visual Studio Code 1.151"
     },
     {
-      "id": "f5e94a339d7a",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-15T16:03:32.000Z",
-      "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2117 # Comments: 1066"
-    },
-    {
       "id": "1f0500997857",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -198,15 +261,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-15T15:00:00.000Z",
       "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
-    },
-    {
-      "id": "ee80c8b267d0",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-15T14:53:47.000Z",
-      "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 414 # Comments: 146"
     },
     {
       "id": "77ed80f7ef22",
@@ -254,15 +308,6 @@
       "summary": ""
     },
     {
-      "id": "a914997cff1f",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T00:00:00.000Z",
-      "summary": ""
-    },
-    {
       "id": "8e284f426b33",
       "title": "This Week in Spring - December 15th, 2026",
       "url": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
@@ -288,24 +333,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-15T00:00:00.000Z",
       "summary": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both."
-    },
-    {
-      "id": "596894ac2d3e",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-14T20:00:00.000Z",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
-      "id": "250fe17bbcbb",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-14T18:00:00.000Z",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
     },
     {
       "id": "67dcb1748023",
@@ -380,24 +407,6 @@
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
     },
     {
-      "id": "e0d5fc18a0e9",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-11T14:00:00.000Z",
-      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned."
-    },
-    {
-      "id": "51f2b3cffcab",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-11T00:00:00.000Z",
-      "summary": ""
-    },
-    {
       "id": "55d125d93b23",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -416,15 +425,6 @@
       "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
     },
     {
-      "id": "1bfd07aab824",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T17:06:40.000Z",
-      "summary": ""
-    },
-    {
       "id": "d6611e3edd57",
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -432,42 +432,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-10T17:00:00.000Z",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-    },
-    {
-      "id": "6f49eb95de11",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T17:00:00.000Z",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-    },
-    {
-      "id": "c337fb3dbd46",
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-10T14:02:57.000Z",
-      "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos."
-    },
-    {
-      "id": "99d45dc42a27",
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-10T14:00:00.000Z",
-      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect."
-    },
-    {
-      "id": "59e896b56ef6",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T13:59:25.000Z",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
     },
     {
       "id": "b25cf17518b7",
@@ -540,6 +504,42 @@
       "category": "Developer Tools",
       "published": "2026-12-09T17:00:00.000Z",
       "summary": "Learn what's new in Visual Studio Code 1.150"
+    },
+    {
+      "id": "648f7e07dcd6",
+      "title": "Ito.ai is Joining Docker",
+      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-09T15:00:00.000Z",
+      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands."
+    },
+    {
+      "id": "ac3b91cc1351",
+      "title": "JDK 28 Rampdown, Value Classes, and More Heads-up - Quality Outreach Newsletter",
+      "url": "https://inside.java/2026/12/09/quality-heads-up/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-09T00:00:00.000Z",
+      "summary": "OpenJDK Quality Outreach December 2026 Newsletter"
+    },
+    {
+      "id": "c47852bc8e5c",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-08T18:00:00.000Z",
+      "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need."
+    },
+    {
+      "id": "5271af2ac382",
+      "title": "How to Use Docker Sandboxes with Aider",
+      "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-08T14:00:00.000Z",
+      "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo."
     }
   ]
 }
