@@ -1,6 +1,168 @@
 {
-  "generatedAt": "2026-12-17T13:15:13.639Z",
+  "generatedAt": "2026-12-17T22:10:00.355Z",
   "items": [
+    {
+      "id": "2407e9440e6d",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-17T21:38:38.000Z",
+      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first."
+    },
+    {
+      "id": "5cbf090b9c64",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-17T20:17:50.000Z",
+      "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page."
+    },
+    {
+      "id": "788632c8583c",
+      "title": "How to Use Docker Sandboxes with Cline",
+      "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-17T19:30:00.000Z",
+      "summary": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files."
+    },
+    {
+      "id": "826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T19:24:18.000Z",
+      "summary": ""
+    },
+    {
+      "id": "ec20de4376ee",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T18:33:57.000Z",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 615 # Comments: 188"
+    },
+    {
+      "id": "f4110be563fa",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:52:43.000Z",
+      "summary": ""
+    },
+    {
+      "id": "fa43638fa3fb",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-17T17:45:23.000Z",
+      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…"
+    },
+    {
+      "id": "7379159793ef",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+      "id": "68b223ca4c39",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:00:00.000Z",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+    },
+    {
+      "id": "839530fbda48",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:00:00.000Z",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+    },
+    {
+      "id": "90dc83743882",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-17T16:46:51.000Z",
+      "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…"
+    },
+    {
+      "id": "84fd84ed2c74",
+      "title": "Docker Sandboxes Now Come with Built-in Inference",
+      "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-17T16:30:00.000Z",
+      "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage."
+    },
+    {
+      "id": "e400bfed8206",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-17T16:20:31.000Z",
+      "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…"
+    },
+    {
+      "id": "883d468a9108",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T15:01:06.000Z",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 715 # Comments: 400"
+    },
+    {
+      "id": "45a93c46fa75",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T14:24:52.000Z",
+      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s..."
+    },
+    {
+      "id": "2dca75d021ad",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T14:24:41.000Z",
+      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work."
+    },
+    {
+      "id": "9536f9f14d79",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T14:00:00.000Z",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
+    },
+    {
+      "id": "5305cc29dec7",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T09:18:12.000Z",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?"
+    },
     {
       "id": "fb3d6ee26fd8",
       "title": "GitHub Copilot is now generally available in Xcode",
@@ -18,6 +180,33 @@
       "category": "AI & LLMs",
       "published": "2026-12-17T00:00:00.000Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+      "id": "2521eacaea28",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "824bc9422260",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "4370bae8a800",
+      "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
+      "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": "On behalf of the team and all contributors, I am pleased to announce that Spring Batch 6.1.1 and 6.0.7 are available now from Maven Central! What's new in Spring Batch 6.1.1 and 6.0.7? These releases bring a number of bug fixes, enhancements, documentation updates as well as dependency updates."
     },
     {
       "id": "b13d8df25deb",
@@ -56,24 +245,6 @@
       "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
     },
     {
-      "id": "8dcbd0184e43",
-      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-16T21:58:26.000Z",
-      "summary": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…"
-    },
-    {
-      "id": "bd0bba0d9dce",
-      "title": "Enterprise teams now support up to 15,000 members",
-      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-16T21:24:56.000Z",
-      "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…"
-    },
-    {
       "id": "1b0d3f6ab7d7",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -83,13 +254,13 @@
       "summary": ""
     },
     {
-      "id": "4015b3cb56ff",
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-16T19:42:21.000Z",
-      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…"
+      "id": "73d138c7e0a2",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-16T18:53:47.000Z",
+      "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 1273 # Comments: 263"
     },
     {
       "id": "13804f5436e7",
@@ -108,24 +279,6 @@
       "category": "Developer Tools",
       "published": "2026-12-16T17:31:44.000Z",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day."
-    },
-    {
-      "id": "f2271f3f7f5d",
-      "title": "MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-16T16:50:08.000Z",
-      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview."
-    },
-    {
-      "id": "69fc2fefe470",
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-16T16:11:41.000Z",
-      "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:"
     },
     {
       "id": "486cd75f8f63",
@@ -218,15 +371,6 @@
       "summary": ""
     },
     {
-      "id": "0eed3d618a97",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T18:00:53.000Z",
-      "summary": ""
-    },
-    {
       "id": "3234257a61f6",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -290,42 +434,6 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
     },
     {
-      "id": "ba2aeecae33d",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T15:47:52.000Z",
-      "summary": ""
-    },
-    {
-      "id": "7b1a45eb0a6a",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T15:13:08.000Z",
-      "summary": ""
-    },
-    {
-      "id": "a4534d543522",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T15:00:00.000Z",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
-    },
-    {
-      "id": "77ed80f7ef22",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T14:00:00.000Z",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
-    },
-    {
       "id": "ff2380d1c077",
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -333,33 +441,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-15T09:55:26.000Z",
       "summary": ""
-    },
-    {
-      "id": "b998739adf02",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T08:00:00.000Z",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-    },
-    {
-      "id": "1c1029e3ac6a",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "8e284f426b33",
-      "title": "This Week in Spring - December 15th, 2026",
-      "url": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-15T00:00:00.000Z",
-      "summary": "Hi, Spring fans! Welcome to another installment of This Week in Spring ! As I write this, I am in an Uber bound for the airport, where I'll take off for sweet Salt Lake City, Utah, to talk to some local organizations! It's going to be amazing."
     },
     {
       "id": "41b844c3ebbe",
@@ -459,87 +540,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-10T18:00:00.000Z",
       "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
-    },
-    {
-      "id": "d6611e3edd57",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-10T17:00:00.000Z",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-    },
-    {
-      "id": "b25cf17518b7",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-10T01:36:41.000Z",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services."
-    },
-    {
-      "id": "e350eb87e6c2",
-      "title": "Big Runtimes Make Efficient Programs",
-      "url": "https://inside.java/2026/12/10/devoxxbelgium-big-runtimes-efficient-program/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-10T00:00:00.000Z",
-      "summary": "How big, sophisticated runtimes improve program efficiency and why the tradeoffs between convenience and performance are more complex than they first appear."
-    },
-    {
-      "id": "72a68fe16962",
-      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
-      "url": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
-      "source": "VS Code",
-      "category": "Developer Tools",
-      "published": "2026-12-10T00:00:00.000Z",
-      "summary": "How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one."
-    },
-    {
-      "id": "6f38421ab656",
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-09T18:29:37.000Z",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself."
-    },
-    {
-      "id": "9ca8b522ff15",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-09T17:01:50.000Z",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together."
-    },
-    {
-      "id": "9b625e8b5b12",
-      "title": "Visual Studio Code 1.150",
-      "url": "https://code.visualstudio.com/updates/v1_150",
-      "source": "VS Code",
-      "category": "Developer Tools",
-      "published": "2026-12-09T17:00:00.000Z",
-      "summary": "Learn what's new in Visual Studio Code 1.150"
-    },
-    {
-      "id": "648f7e07dcd6",
-      "title": "Ito.ai is Joining Docker",
-      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
-      "source": "Docker",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-09T15:00:00.000Z",
-      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands."
-    },
-    {
-      "id": "ac3b91cc1351",
-      "title": "JDK 28 Rampdown, Value Classes, and More Heads-up - Quality Outreach Newsletter",
-      "url": "https://inside.java/2026/12/09/quality-heads-up/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-09T00:00:00.000Z",
-      "summary": "OpenJDK Quality Outreach December 2026 Newsletter"
     }
   ]
 }
