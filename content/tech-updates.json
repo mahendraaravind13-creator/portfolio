@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:30:28.997Z",
+  "generatedAt": "2026-12-18T12:53:45.121Z",
   "items": [
     {
       "id": "e86c773126ef",
@@ -9,6 +9,15 @@
       "category": "AI & LLMs",
       "published": "2026-12-18T05:00:13.000Z",
       "summary": ""
+    },
+    {
+      "id": "33c883f1b4af",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T04:55:30.000Z",
+      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 515 # Comments: 182"
     },
     {
       "id": "9f28c0960a3d",
@@ -29,6 +38,15 @@
       "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports."
     },
     {
+      "id": "9920a4e1c7b4",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
+    },
+    {
       "id": "60eecbf2d5b0",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -45,6 +63,15 @@
       "category": "Developer Tools",
       "published": "2026-12-17T21:38:38.000Z",
       "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first."
+    },
+    {
+      "id": "2956c199b1d8",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T20:30:57.000Z",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 402 # Comments: 50"
     },
     {
       "id": "5cbf090b9c64",
@@ -80,7 +107,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-17T18:33:57.000Z",
-      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1143 # Comments: 314"
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1453 # Comments: 356"
     },
     {
       "id": "691ed60d01a6",
@@ -110,13 +137,22 @@
       "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…"
     },
     {
+      "id": "ea1cc6005f36",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T17:43:42.000Z",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 501 # Comments: 244"
+    },
+    {
       "id": "98485e87b11c",
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-17T17:05:34.000Z",
-      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 545 # Comments: 317"
+      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 615 # Comments: 366"
     },
     {
       "id": "7379159793ef",
@@ -170,25 +206,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-17T15:01:06.000Z",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 872 # Comments: 506"
-    },
-    {
-      "id": "45a93c46fa75",
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T14:24:52.000Z",
-      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s..."
-    },
-    {
-      "id": "2dca75d021ad",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T14:24:41.000Z",
-      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work."
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 961 # Comments: 556"
     },
     {
       "id": "9536f9f14d79",
@@ -198,15 +216,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-17T14:00:00.000Z",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
-    },
-    {
-      "id": "1d2e8521c9a7",
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T05:55:27.000Z",
-      "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 494 # Comments: 344"
     },
     {
       "id": "3bf7f4bcfffb",
@@ -236,15 +245,6 @@
       "summary": ""
     },
     {
-      "id": "8fd4032d0f3d",
-      "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
-      "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "On behalf of the team and everyone who has contributed, I'm happy to announce that Spring Web Services 5.1.1 and 5.0.5 have been released and are now available from Maven Central. Spring Web Services 5.1.1 includes 11 bug fixes, documentation improvements, and dependency upgrades ."
-    },
-    {
       "id": "4370bae8a800",
       "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
       "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
@@ -254,22 +254,22 @@
       "summary": "On behalf of the team and all contributors, I am pleased to announce that Spring Batch 6.1.1 and 6.0.7 are available now from Maven Central! What's new in Spring Batch 6.1.1 and 6.0.7? These releases bring a number of bug fixes, enhancements, documentation updates as well as dependency updates."
     },
     {
-      "id": "b13d8df25deb",
-      "title": "A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu",
-      "url": "https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale",
+      "id": "be50496c9ebf",
+      "title": "Spring Data 2026.1.1, 2026.0.4 and 2025.1.10 released",
+      "url": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
       "source": "Spring",
       "category": "Frameworks & Languages",
       "published": "2026-12-17T00:00:00.000Z",
-      "summary": "Hi, Spring and PaaS fans! Why the future of software coordination matters now: join AWS' James Ward and myself as we talk to Tanzu Distinguished Engineer Ben Hale and hear how Tanzu is evolving around agent runtimes, MCP server bindings, and OAuth-protected access so agents can work at scale."
+      "summary": "On behalf of the team and everyone who has contributed, I'm pleased to announce the availability of the 2026.1.1 , 2026.0.4 and 2025.1.10 service releases. As always the releases include bug fixes as well as documentation and dependency updates."
     },
     {
-      "id": "a21515954501",
-      "title": "The X-Forwarded-* vs Forwarded Header Conundrum",
-      "url": "https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults",
+      "id": "8fd4032d0f3d",
+      "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
+      "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
       "source": "Spring",
       "category": "Frameworks & Languages",
       "published": "2026-12-17T00:00:00.000Z",
-      "summary": "Proxies use \"forwarded\"-type headers to indicate where the request came from. There are two alternatives they could use. X-Forwarded-* headers is the original choice and a de facto convention. In 2014, RFC 7239 added the standard Forwarded header."
+      "summary": "On behalf of the team and everyone who has contributed, I'm happy to announce that Spring Web Services 5.1.1 and 5.0.5 have been released and are now available from Maven Central. Spring Web Services 5.1.1 includes 11 bug fixes, documentation improvements, and dependency upgrades ."
     },
     {
       "id": "f07d6205f409",
