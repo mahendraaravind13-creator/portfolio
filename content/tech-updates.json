@@ -1,6 +1,168 @@
 {
-  "generatedAt": "2026-12-18T12:53:45.121Z",
+  "generatedAt": "2026-12-18T22:04:49.257Z",
   "items": [
+    {
+      "id": "401c45935444",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T19:18:01.000Z",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions)."
+    },
+    {
+      "id": "951e473787e7",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T19:13:01.000Z",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…"
+    },
+    {
+      "id": "35e26314dba6",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T18:58:43.000Z",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…"
+    },
+    {
+      "id": "5b08f1191efa",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T18:06:01.000Z",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 635 # Comments: 203"
+    },
+    {
+      "id": "86807facf4d5",
+      "title": "What we shipped on Docker Hub in 2026",
+      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-18T17:00:00.000Z",
+      "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software."
+    },
+    {
+      "id": "00bed7d324c7",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-18T16:45:08.000Z",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+    },
+    {
+      "id": "30be574f6391",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T16:33:12.000Z",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 498 # Comments: 424"
+    },
+    {
+      "id": "5a77f8cdd42c",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T16:15:01.000Z",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 465 # Comments: 321"
+    },
+    {
+      "id": "2311d667b147",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T16:00:00.000Z",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    {
+      "id": "d5a31a414001",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-18T16:00:00.000Z",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries."
+    },
+    {
+      "id": "6002eb6a2238",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T13:37:18.000Z",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC)."
+    },
+    {
+      "id": "85f4bae9d77c",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T13:33:32.000Z",
+      "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1058 # Comments: 285"
+    },
+    {
+      "id": "cb0b121f6b14",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T13:32:36.000Z",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available."
+    },
+    {
+      "id": "80f0109b675d",
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T11:30:32.000Z",
+      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 436 # Comments: 341"
+    },
+    {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "id": "d7ed07e784d4",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-18T08:44:07.000Z",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 431 # Comments: 166"
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T08:00:00.000Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "id": "3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
     {
       "id": "e86c773126ef",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -9,15 +171,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-18T05:00:13.000Z",
       "summary": ""
-    },
-    {
-      "id": "33c883f1b4af",
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-18T04:55:30.000Z",
-      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 515 # Comments: 182"
     },
     {
       "id": "9f28c0960a3d",
@@ -29,13 +182,22 @@
       "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has."
     },
     {
-      "id": "7538f074915f",
-      "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-18T00:46:43.000Z",
-      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports."
+      "id": "73dd2a7b8870",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "id": "2bce7c1a0227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": ""
     },
     {
       "id": "9920a4e1c7b4",
@@ -47,6 +209,33 @@
       "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
     },
     {
+      "id": "40b58c22ca13",
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 Release Train is available today. The release can be found in Maven Central . You can check out the 2025.1.6 release notes for more information ."
+    },
+    {
+      "id": "0801a26dc6be",
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2026.0.1 Release Train is available today. The release can be found in Maven Central . You can check out the 2026.0.1 release notes for more information ."
+    },
+    {
+      "id": "94172b436b15",
+      "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
+      "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": "On behalf of the team and everyone who contributed, I am pleased to announce that Spring AMQP 4.2.1 , 4.1.4 and 4.0.8 with bug &#x26; CVE fixes and dependency upgrades are available in Maven Central. See their release notes for more information: 4.2.1 , 4.1.4 and 4.0.8 ."
+    },
+    {
       "id": "60eecbf2d5b0",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -54,33 +243,6 @@
       "category": "Developer Tools",
       "published": "2026-12-17T23:34:10.000Z",
       "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
-    },
-    {
-      "id": "2407e9440e6d",
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-17T21:38:38.000Z",
-      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first."
-    },
-    {
-      "id": "2956c199b1d8",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T20:30:57.000Z",
-      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 402 # Comments: 50"
-    },
-    {
-      "id": "5cbf090b9c64",
-      "title": "Rerun checks and manage reviews from pull request Overview",
-      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-17T20:17:50.000Z",
-      "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page."
     },
     {
       "id": "788632c8583c",
@@ -101,15 +263,6 @@
       "summary": ""
     },
     {
-      "id": "ec20de4376ee",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T18:33:57.000Z",
-      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1453 # Comments: 356"
-    },
-    {
       "id": "691ed60d01a6",
       "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
       "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
@@ -126,33 +279,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-17T17:52:43.000Z",
       "summary": ""
-    },
-    {
-      "id": "fa43638fa3fb",
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-17T17:45:23.000Z",
-      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…"
-    },
-    {
-      "id": "ea1cc6005f36",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T17:43:42.000Z",
-      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 501 # Comments: 244"
-    },
-    {
-      "id": "98485e87b11c",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T17:05:34.000Z",
-      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 615 # Comments: 366"
     },
     {
       "id": "7379159793ef",
@@ -182,15 +308,6 @@
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
     },
     {
-      "id": "90dc83743882",
-      "title": "Secret risk assessments now show enterprise public leaks",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-17T16:46:51.000Z",
-      "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…"
-    },
-    {
       "id": "84fd84ed2c74",
       "title": "Docker Sandboxes Now Come with Built-in Inference",
       "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
@@ -198,15 +315,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-17T16:30:00.000Z",
       "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage."
-    },
-    {
-      "id": "883d468a9108",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-17T15:01:06.000Z",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 961 # Comments: 556"
     },
     {
       "id": "9536f9f14d79",
@@ -243,33 +351,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-17T00:00:00.000Z",
       "summary": ""
-    },
-    {
-      "id": "4370bae8a800",
-      "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
-      "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "On behalf of the team and all contributors, I am pleased to announce that Spring Batch 6.1.1 and 6.0.7 are available now from Maven Central! What's new in Spring Batch 6.1.1 and 6.0.7? These releases bring a number of bug fixes, enhancements, documentation updates as well as dependency updates."
-    },
-    {
-      "id": "be50496c9ebf",
-      "title": "Spring Data 2026.1.1, 2026.0.4 and 2025.1.10 released",
-      "url": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "On behalf of the team and everyone who has contributed, I'm pleased to announce the availability of the 2026.1.1 , 2026.0.4 and 2025.1.10 service releases. As always the releases include bug fixes as well as documentation and dependency updates."
-    },
-    {
-      "id": "8fd4032d0f3d",
-      "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
-      "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "On behalf of the team and everyone who has contributed, I'm happy to announce that Spring Web Services 5.1.1 and 5.0.5 have been released and are now available from Maven Central. Spring Web Services 5.1.1 includes 11 bug fixes, documentation improvements, and dependency upgrades ."
     },
     {
       "id": "f07d6205f409",
@@ -344,33 +425,6 @@
       "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
     },
     {
-      "id": "19e31c1d63ba",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T12:20:44.000Z",
-      "summary": ""
-    },
-    {
-      "id": "bab42aca1526",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T00:00:00.000Z",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-    },
-    {
-      "id": "4c652b419848",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T00:00:00.000Z",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-    },
-    {
       "id": "995e10c33d73",
       "title": "Kubernetes v1.38: The Lotus of the Heart",
       "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
@@ -387,24 +441,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-15T18:01:30.000Z",
       "summary": ""
-    },
-    {
-      "id": "3234257a61f6",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
-      "id": "4474ad40f155",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
     },
     {
       "id": "cfa097ca476c",
@@ -504,42 +540,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-14T14:00:00.000Z",
       "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
-    },
-    {
-      "id": "a4c73d395d72",
-      "title": "Stable ABI for Free-Threaded Builds",
-      "url": "https://blog.python.org/2026/12/abi3t/",
-      "source": "Python",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-14T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "79b4bfcd2966",
-      "title": "Training Java: Ahead of Time Updates from Project Leyden",
-      "url": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-14T00:00:00.000Z",
-      "summary": "Come hear the details of what’s new in Leyden and what’s in the pipeline."
-    },
-    {
-      "id": "21edf935ab9d",
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-11T15:59:41.000Z",
-      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security."
-    },
-    {
-      "id": "34019ad79910",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-11T14:59:34.000Z",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
     }
   ]
 }
