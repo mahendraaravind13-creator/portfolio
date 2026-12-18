@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-17T22:10:00.355Z",
+  "generatedAt": "2026-12-18T05:30:28.997Z",
   "items": [
+    {
+      "id": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-18T05:00:13.000Z",
+      "summary": ""
+    },
+    {
+      "id": "9f28c0960a3d",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T00:58:37.000Z",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has."
+    },
+    {
+      "id": "7538f074915f",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-18T00:46:43.000Z",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports."
+    },
+    {
+      "id": "60eecbf2d5b0",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-17T23:34:10.000Z",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
+    },
     {
       "id": "2407e9440e6d",
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
@@ -44,7 +80,16 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-17T18:33:57.000Z",
-      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 615 # Comments: 188"
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1143 # Comments: 314"
+    },
+    {
+      "id": "691ed60d01a6",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-17T18:30:00.000Z",
+      "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod."
     },
     {
       "id": "f4110be563fa",
@@ -63,6 +108,15 @@
       "category": "Developer Tools",
       "published": "2026-12-17T17:45:23.000Z",
       "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…"
+    },
+    {
+      "id": "98485e87b11c",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-17T17:05:34.000Z",
+      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 545 # Comments: 317"
     },
     {
       "id": "7379159793ef",
@@ -110,22 +164,13 @@
       "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage."
     },
     {
-      "id": "e400bfed8206",
-      "title": "GitHub Code Quality checks billing before you enable it",
-      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-17T16:20:31.000Z",
-      "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…"
-    },
-    {
       "id": "883d468a9108",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-17T15:01:06.000Z",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 715 # Comments: 400"
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 872 # Comments: 506"
     },
     {
       "id": "45a93c46fa75",
@@ -155,22 +200,13 @@
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
     },
     {
-      "id": "5305cc29dec7",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
+      "id": "1d2e8521c9a7",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-17T09:18:12.000Z",
-      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?"
-    },
-    {
-      "id": "fb3d6ee26fd8",
-      "title": "GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-17T01:09:56.000Z",
-      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…"
+      "published": "2026-12-17T05:55:27.000Z",
+      "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 494 # Comments: 344"
     },
     {
       "id": "3bf7f4bcfffb",
@@ -200,6 +236,15 @@
       "summary": ""
     },
     {
+      "id": "8fd4032d0f3d",
+      "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
+      "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": "On behalf of the team and everyone who has contributed, I'm happy to announce that Spring Web Services 5.1.1 and 5.0.5 have been released and are now available from Maven Central. Spring Web Services 5.1.1 includes 11 bug fixes, documentation improvements, and dependency upgrades ."
+    },
+    {
       "id": "4370bae8a800",
       "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
       "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
@@ -227,15 +272,6 @@
       "summary": "Proxies use \"forwarded\"-type headers to indicate where the request came from. There are two alternatives they could use. X-Forwarded-* headers is the original choice and a de facto convention. In 2014, RFC 7239 added the standard Forwarded header."
     },
     {
-      "id": "d5dbfaab5b7a",
-      "title": "Spring Tools for coding agents: Ten things to ask your agent",
-      "url": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "The recently released Spring Tools 5.5 includes a significantly improved plugin for coding agents like Claude Code, Codex, GitHub Copilot CLI, and Open Code 2. Most of this work got contributed by Patrick Baumgartner (42talents), who is a Java Champion and contributes to the Spring Tools agent plugin."
-    },
-    {
       "id": "f07d6205f409",
       "title": "Episode 78 “AI Transformation Strategies” [I/O]",
       "url": "https://inside.java/podcast/78/",
@@ -252,15 +288,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-16T20:03:38.000Z",
       "summary": ""
-    },
-    {
-      "id": "73d138c7e0a2",
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-16T18:53:47.000Z",
-      "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 1273 # Comments: 263"
     },
     {
       "id": "13804f5436e7",
@@ -342,15 +369,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-16T00:00:00.000Z",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-    },
-    {
-      "id": "f258e33b5eb5",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T00:00:00.000Z",
-      "summary": ""
     },
     {
       "id": "995e10c33d73",
@@ -522,24 +540,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-11T14:59:34.000Z",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-      "id": "55d125d93b23",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-10T22:01:44.000Z",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing."
-    },
-    {
-      "id": "a565b8592d6a",
-      "title": "How Next.js makes your apps safer, faster, and better with every release",
-      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
-      "source": "Next.js",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-10T18:00:00.000Z",
-      "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
     }
   ]
 }
