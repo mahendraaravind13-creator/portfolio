@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-19T12:20:16.107Z",
+  "generatedAt": "2026-12-19T21:25:09.854Z",
   "items": [
+    {
+      "id": "dbac23fc743d",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T18:29:30.000Z",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now."
+    },
+    {
+      "id": "d608a5b0482f",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T16:14:51.000Z",
+      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1351 # Comments: 360"
+    },
+    {
+      "id": "c8674f293dc3",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T14:06:24.000Z",
+      "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1556 # Comments: 608"
+    },
+    {
+      "id": "1dfcfc69a695",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T08:04:59.000Z",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer."
+    },
+    {
+      "id": "1e81f7a864f1",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T01:45:19.000Z",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 712 # Comments: 743"
+    },
+    {
+      "id": "4cb2c144b712",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T01:31:44.000Z",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 413 # Comments: 248"
+    },
     {
       "id": "401c45935444",
       "title": "GitHub Copilot models deprecated on December 18, 2026",
@@ -486,60 +540,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-14T16:30:02.000Z",
       "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent."
-    },
-    {
-      "id": "958916374fe5",
-      "title": "Programmable Flow Protection is now generally available",
-      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-14T14:00:00.000Z",
-      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
-    },
-    {
-      "id": "a4c73d395d72",
-      "title": "Stable ABI for Free-Threaded Builds",
-      "url": "https://blog.python.org/2026/12/abi3t/",
-      "source": "Python",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-14T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "79b4bfcd2966",
-      "title": "Training Java: Ahead of Time Updates from Project Leyden",
-      "url": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-14T00:00:00.000Z",
-      "summary": "Come hear the details of what’s new in Leyden and what’s in the pipeline."
-    },
-    {
-      "id": "34019ad79910",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-11T14:59:34.000Z",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-      "id": "55d125d93b23",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-10T22:01:44.000Z",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing."
-    },
-    {
-      "id": "a565b8592d6a",
-      "title": "How Next.js makes your apps safer, faster, and better with every release",
-      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
-      "source": "Next.js",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-10T18:00:00.000Z",
-      "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
     }
   ]
 }
