@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-19T21:25:09.854Z",
+  "generatedAt": "2026-12-20T05:10:12.828Z",
   "items": [
     {
+      "id": "7bbd39d1de25",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T22:47:07.000Z",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 588 # Comments: 277"
+    },
+    {
+      "id": "d28a5b66f5ed",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-19T19:18:21.000Z",
+      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services."
+    },
+    {
       "id": "dbac23fc743d",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News (top)",
       "category": "Industry",
@@ -17,7 +35,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-19T16:14:51.000Z",
-      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1351 # Comments: 360"
+      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1776 # Comments: 425"
     },
     {
       "id": "c8674f293dc3",
@@ -26,34 +44,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-19T14:06:24.000Z",
-      "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1556 # Comments: 608"
-    },
-    {
-      "id": "1dfcfc69a695",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T08:04:59.000Z",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer."
-    },
-    {
-      "id": "1e81f7a864f1",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T01:45:19.000Z",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 712 # Comments: 743"
-    },
-    {
-      "id": "4cb2c144b712",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T01:31:44.000Z",
-      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 413 # Comments: 248"
+      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2203 # Comments: 760"
     },
     {
       "id": "401c45935444",
@@ -540,6 +531,15 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-14T16:30:02.000Z",
       "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent."
+    },
+    {
+      "id": "958916374fe5",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-14T14:00:00.000Z",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
     }
   ]
 }
