@@ -1,51 +1,6 @@
 {
-  "generatedAt": "2026-12-20T05:10:12.828Z",
+  "generatedAt": "2026-12-20T12:27:15.228Z",
   "items": [
-    {
-      "id": "7bbd39d1de25",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T22:47:07.000Z",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 588 # Comments: 277"
-    },
-    {
-      "id": "d28a5b66f5ed",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T19:18:21.000Z",
-      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services."
-    },
-    {
-      "id": "dbac23fc743d",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T18:29:30.000Z",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now."
-    },
-    {
-      "id": "d608a5b0482f",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T16:14:51.000Z",
-      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1776 # Comments: 425"
-    },
-    {
-      "id": "c8674f293dc3",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T14:06:24.000Z",
-      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2203 # Comments: 760"
-    },
     {
       "id": "401c45935444",
       "title": "GitHub Copilot models deprecated on December 18, 2026",
@@ -540,6 +495,51 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-14T14:00:00.000Z",
       "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
+    },
+    {
+      "id": "a4c73d395d72",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "url": "https://blog.python.org/2026/12/abi3t/",
+      "source": "Python",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-14T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "79b4bfcd2966",
+      "title": "Training Java: Ahead of Time Updates from Project Leyden",
+      "url": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-14T00:00:00.000Z",
+      "summary": "Come hear the details of what’s new in Leyden and what’s in the pipeline."
+    },
+    {
+      "id": "34019ad79910",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-11T14:59:34.000Z",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "id": "55d125d93b23",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-10T22:01:44.000Z",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing."
+    },
+    {
+      "id": "a565b8592d6a",
+      "title": "How Next.js makes your apps safer, faster, and better with every release",
+      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-10T18:00:00.000Z",
+      "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
     }
   ]
 }
