@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-20T21:40:59.506Z",
+  "generatedAt": "2026-12-21T05:47:21.637Z",
   "items": [
+    {
+      "id": "eac6358bcb59",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-21T00:41:17.000Z",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 415 # Comments: 134"
+    },
+    {
+      "id": "a93e991505fd",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-20T23:50:36.000Z",
+      "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 868 # Comments: 399"
+    },
+    {
+      "id": "a0e914825c36",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-20T19:52:05.000Z",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 602 # Comments: 173"
+    },
+    {
+      "id": "ea9b65c77c6b",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-20T15:06:01.000Z",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item."
+    },
     {
       "id": "293a93e68933",
       "title": "Block Anthropic traffic from your websites",
@@ -8,34 +44,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-20T12:37:23.000Z",
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1286 # Comments: 543"
-    },
-    {
-      "id": "fb54b814ab50",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-20T11:13:15.000Z",
-      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 579 # Comments: 298"
-    },
-    {
-      "id": "6d89e8592c1d",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-20T07:48:49.000Z",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 499 # Comments: 125"
-    },
-    {
-      "id": "dbac23fc743d",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-19T18:29:30.000Z",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now."
+      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1488 # Comments: 613"
     },
     {
       "id": "401c45935444",
@@ -531,15 +540,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-14T14:00:00.000Z",
       "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
-    },
-    {
-      "id": "a4c73d395d72",
-      "title": "Stable ABI for Free-Threaded Builds",
-      "url": "https://blog.python.org/2026/12/abi3t/",
-      "source": "Python",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-14T00:00:00.000Z",
-      "summary": ""
     }
   ]
 }
