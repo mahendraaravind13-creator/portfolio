@@ -1,6 +1,69 @@
 {
-  "generatedAt": "2026-12-22T00:42:31.811Z",
+  "generatedAt": "2026-12-22T14:11:24.204Z",
   "items": [
+    {
+      "id": "f3e7113f70ed",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    },
+    {
+      "id": "1d334f1fc6a5",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T09:36:14.000Z",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 677 # Comments: 295"
+    },
+    {
+      "id": "b441cd3bb972",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T07:34:38.000Z",
+      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 751 # Comments: 187"
+    },
+    {
+      "id": "4df21df891e2",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T07:21:28.000Z",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!"
+    },
+    {
+      "id": "c20d3e997716",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T06:05:14.000Z",
+      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1065 # Comments: 282"
+    },
+    {
+      "id": "beabcd4d735e",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T02:25:42.000Z",
+      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 637 # Comments: 96"
+    },
+    {
+      "id": "139e0500aea2",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T02:18:16.000Z",
+      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 887 # Comments: 447"
+    },
     {
       "id": "1df8e7d16c05",
       "title": "Email notification fixes on github.com",
@@ -29,15 +92,6 @@
       "summary": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands."
     },
     {
-      "id": "1ffb32e6c778",
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-21T20:45:25.000Z",
-      "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 522 # Comments: 126"
-    },
-    {
       "id": "081f50636f0a",
       "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
       "url": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
@@ -45,15 +99,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-21T20:43:27.000Z",
       "summary": "Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command."
-    },
-    {
-      "id": "945597f48594",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-21T19:36:02.000Z",
-      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 914 # Comments: 1076"
     },
     {
       "id": "3d627eddd24a",
@@ -101,15 +146,6 @@
       "summary": ""
     },
     {
-      "id": "4377390698f3",
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-21T17:05:56.000Z",
-      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 661 # Comments: 195"
-    },
-    {
       "id": "7bf8937b38a7",
       "title": "70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -155,15 +191,6 @@
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance."
     },
     {
-      "id": "e337acc79ce4",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-21T13:58:01.000Z",
-      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 518 # Comments: 384"
-    },
-    {
       "id": "cd6b8402bc30",
       "title": "Code scanning webhook for completed SARIF uploads",
       "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
@@ -189,6 +216,15 @@
       "category": "AI & LLMs",
       "published": "2026-12-21T05:44:00.000Z",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "id": "1c9692f31592",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     },
     {
       "id": "996a2b0ffaad",
@@ -270,15 +306,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-18T11:30:00.000Z",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    },
-    {
-      "id": "d7e1ba763c15",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-18T08:00:00.000Z",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
     },
     {
       "id": "2bce7c1a0227",
@@ -513,33 +540,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-15T18:01:30.000Z",
       "summary": ""
-    },
-    {
-      "id": "cb360e8c5783",
-      "title": "December 2026 Security Release",
-      "url": "https://nextjs.org/blog/december-2026-security-release",
-      "source": "Next.js",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-15T18:00:00.000Z",
-      "summary": "The December 2026 security release for Next.js is now available"
-    },
-    {
-      "id": "c082269cff0e",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T17:53:30.000Z",
-      "summary": ""
-    },
-    {
-      "id": "63d848b91873",
-      "title": "Visual Studio Code 1.151",
-      "url": "https://code.visualstudio.com/updates/v1_151",
-      "source": "VS Code",
-      "category": "Developer Tools",
-      "published": "2026-12-15T17:00:00.000Z",
-      "summary": "Learn what's new in Visual Studio Code 1.151"
     }
   ]
 }
