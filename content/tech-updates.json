@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-22T14:11:24.204Z",
+  "generatedAt": "2026-12-22T23:13:04.724Z",
   "items": [
+    {
+      "id": "0fa2b8f12d2b",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-22T20:50:57.000Z",
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF."
+    },
+    {
+      "id": "4016960f435f",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T19:46:26.000Z",
+      "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 740 # Comments: 404"
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-22T19:00:00.000Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "a147d9c3adc4",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-22T18:28:16.000Z",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge."
+    },
+    {
+      "id": "02832e912cd9",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-22T17:10:18.000Z",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them."
+    },
+    {
+      "id": "3dc2e7220df5",
+      "title": "Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-22T17:07:53.000Z",
+      "summary": "This update expands secret scanning's detection coverage:"
+    },
+    {
+      "id": "e02707005a81",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-22T17:03:34.000Z",
+      "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings."
+    },
+    {
+      "id": "3fccf3579019",
+      "title": "My 2026 in Agents",
+      "url": "https://www.docker.com/blog/my-2026-in-agents/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-22T17:00:00.000Z",
+      "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in..."
+    },
+    {
+      "id": "1e960c35a766",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-22T16:00:00.000Z",
+      "summary": "This is a first step toward a self-improving analytics agent."
+    },
+    {
+      "id": "5ac4b853eee3",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T15:58:09.000Z",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1180 # Comments: 240"
+    },
+    {
+      "id": "78cdae99956c",
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T14:08:25.000Z",
+      "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 465 # Comments: 147"
+    },
     {
       "id": "f3e7113f70ed",
       "title": "Bringing real-time security oversight to AI agents",
@@ -11,22 +110,31 @@
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
-      "id": "1d334f1fc6a5",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
+      "id": "e90cc7a92e91",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-22T09:36:14.000Z",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 677 # Comments: 295"
+      "published": "2026-12-22T13:38:26.000Z",
+      "summary": "https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 691 # Comments: 585"
     },
     {
-      "id": "b441cd3bb972",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
+      "id": "c0efd3bb69fc",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-22T12:00:00.000Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+      "id": "9860aca1658f",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-22T07:34:38.000Z",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 751 # Comments: 187"
+      "published": "2026-12-22T11:36:06.000Z",
+      "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 446 # Comments: 239"
     },
     {
       "id": "4df21df891e2",
@@ -38,31 +146,13 @@
       "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!"
     },
     {
-      "id": "c20d3e997716",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-22T06:05:14.000Z",
-      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1065 # Comments: 282"
-    },
-    {
-      "id": "beabcd4d735e",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-22T02:25:42.000Z",
-      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 637 # Comments: 96"
-    },
-    {
-      "id": "139e0500aea2",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-22T02:18:16.000Z",
-      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 887 # Comments: 447"
+      "id": "28d968d7b7b0",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-22T00:00:00.000Z",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     },
     {
       "id": "1df8e7d16c05",
@@ -191,15 +281,6 @@
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance."
     },
     {
-      "id": "cd6b8402bc30",
-      "title": "Code scanning webhook for completed SARIF uploads",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-21T08:46:08.000Z",
-      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…"
-    },
-    {
       "id": "161319e6b534",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
@@ -218,24 +299,6 @@
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
     },
     {
-      "id": "1c9692f31592",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-21T00:00:00.000Z",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
-    },
-    {
-      "id": "996a2b0ffaad",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-21T00:00:00.000Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-    },
-    {
       "id": "c2773e440202",
       "title": "Beyond Java’s Vector API: A Quest for a Lower Level API",
       "url": "https://inside.java/2026/12/21/beyond-java-vector-api/",
@@ -243,15 +306,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-21T00:00:00.000Z",
       "summary": "This talk traces the evolution of the Vector API, highlighting where it worked well and where it fell short."
-    },
-    {
-      "id": "401c45935444",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-18T19:18:01.000Z",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions)."
     },
     {
       "id": "35c541611563",
@@ -297,15 +351,6 @@
       "category": "Developer Tools",
       "published": "2026-12-18T16:00:00.000Z",
       "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries."
-    },
-    {
-      "id": "7937d54a3be5",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-18T11:30:00.000Z",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
     },
     {
       "id": "2bce7c1a0227",
@@ -494,51 +539,6 @@
       "source": "Google DeepMind",
       "category": "AI & LLMs",
       "published": "2026-12-16T16:00:35.000Z",
-      "summary": ""
-    },
-    {
-      "id": "df3fca8138de",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-16T14:01:07.000Z",
-      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
-    },
-    {
-      "id": "47a3318bfdaf",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-16T14:00:00.000Z",
-      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies."
-    },
-    {
-      "id": "b9bacbd0f5cc",
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "source": "Cloudflare",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-16T14:00:00.000Z",
-      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
-    },
-    {
-      "id": "995e10c33d73",
-      "title": "Kubernetes v1.38: The Lotus of the Heart",
-      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "source": "Kubernetes",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-16T00:00:00.000Z",
-      "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features."
-    },
-    {
-      "id": "c89a305ded37",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-15T18:01:30.000Z",
       "summary": ""
     }
   ]
