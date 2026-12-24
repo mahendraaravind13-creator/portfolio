@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:14:38.667Z",
+  "generatedAt": "2026-12-24T14:02:12.979Z",
   "items": [
     {
       "id": "2f18cb91dbf4",
@@ -27,24 +27,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-23T18:30:00.000Z",
       "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse."
-    },
-    {
-      "id": "0157219599a9",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T17:13:48.000Z",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1008 # Comments: 140"
-    },
-    {
-      "id": "e73662f8cc69",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T06:27:34.000Z",
-      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 500 # Comments: 171"
     },
     {
       "id": "47c8b3394061",
@@ -162,15 +144,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-22T12:00:00.000Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
-      "id": "e5f811cdf98a",
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-22T00:22:44.000Z",
-      "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 580 # Comments: 853"
     },
     {
       "id": "28d968d7b7b0",
@@ -540,6 +513,33 @@
       "category": "AI & LLMs",
       "published": "2026-12-16T16:00:35.000Z",
       "summary": ""
+    },
+    {
+      "id": "995e10c33d73",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-16T00:00:00.000Z",
+      "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features."
+    },
+    {
+      "id": "c89a305ded37",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-15T18:01:30.000Z",
+      "summary": ""
+    },
+    {
+      "id": "cb360e8c5783",
+      "title": "December 2026 Security Release",
+      "url": "https://nextjs.org/blog/december-2026-security-release",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-15T18:00:00.000Z",
+      "summary": "The December 2026 security release for Next.js is now available"
     }
   ]
 }
