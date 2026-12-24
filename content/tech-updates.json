@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:03:42.572Z",
+  "generatedAt": "2026-12-24T06:14:38.667Z",
   "items": [
     {
       "id": "2f18cb91dbf4",
@@ -20,22 +20,22 @@
       "summary": "This update expands secret scanning's detection coverage:"
     },
     {
+      "id": "422d291ba0d5",
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-23T18:30:00.000Z",
+      "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse."
+    },
+    {
       "id": "0157219599a9",
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-23T17:13:48.000Z",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 810 # Comments: 118"
-    },
-    {
-      "id": "d42adcb803fc",
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T13:18:34.000Z",
-      "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 512 # Comments: 157"
+      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1008 # Comments: 140"
     },
     {
       "id": "e73662f8cc69",
@@ -44,7 +44,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-23T06:27:34.000Z",
-      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 461 # Comments: 151"
+      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 500 # Comments: 171"
     },
     {
       "id": "47c8b3394061",
@@ -54,6 +54,15 @@
       "category": "AI & LLMs",
       "published": "2026-12-23T00:00:00.000Z",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "11af01232ac1",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "category": "AI & LLMs",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
       "id": "0fa2b8f12d2b",
@@ -153,6 +162,15 @@
       "category": "AI & LLMs",
       "published": "2026-12-22T12:00:00.000Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+      "id": "e5f811cdf98a",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-22T00:22:44.000Z",
+      "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 580 # Comments: 853"
     },
     {
       "id": "28d968d7b7b0",
@@ -290,15 +308,6 @@
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance."
     },
     {
-      "id": "161319e6b534",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "category": "AI & LLMs",
-      "published": "2026-12-21T06:00:00.000Z",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-    },
-    {
       "id": "c2773e440202",
       "title": "Beyond Java’s Vector API: A Quest for a Lower Level API",
       "url": "https://inside.java/2026/12/21/beyond-java-vector-api/",
@@ -371,15 +380,6 @@
       "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
     },
     {
-      "id": "0801a26dc6be",
-      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-18T00:00:00.000Z",
-      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2026.0.1 Release Train is available today. The release can be found in Maven Central . You can check out the 2026.0.1 release notes for more information ."
-    },
-    {
       "id": "40b58c22ca13",
       "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
       "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
@@ -387,6 +387,15 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-18T00:00:00.000Z",
       "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 Release Train is available today. The release can be found in Maven Central . You can check out the 2025.1.6 release notes for more information ."
+    },
+    {
+      "id": "0801a26dc6be",
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2026.0.1 Release Train is available today. The release can be found in Maven Central . You can check out the 2026.0.1 release notes for more information ."
     },
     {
       "id": "60eecbf2d5b0",
@@ -531,15 +540,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-16T16:00:35.000Z",
       "summary": ""
-    },
-    {
-      "id": "995e10c33d73",
-      "title": "Kubernetes v1.38: The Lotus of the Heart",
-      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "source": "Kubernetes",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-16T00:00:00.000Z",
-      "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features."
     }
   ]
 }
