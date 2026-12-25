@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-12-25T13:56:28.725Z",
+  "generatedAt": "2026-12-25T23:00:04.473Z",
   "items": [
     {
-      "id": "30ad5ba73d85",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "id": "eb119aff021b",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-25T05:34:38.000Z",
-      "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 965 # Comments: 307"
+      "published": "2026-12-25T18:01:56.000Z",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 503 # Comments: 165"
     },
     {
-      "id": "ed71a8a4f38b",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "id": "c61199643eed",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-24T19:48:05.000Z",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 616 # Comments: 232"
+      "published": "2026-12-25T14:59:10.000Z",
+      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 472 # Comments: 366"
+    },
+    {
+      "id": "ff7027e9247b",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-25T13:35:44.000Z",
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 539 # Comments: 180"
+    },
+    {
+      "id": "f95efa2fb7d3",
+      "title": "A Bootiful Podcast: Circle CI SVP Randy Shoup",
+      "url": "https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup",
+      "source": "Spring",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-25T00:00:00.000Z",
+      "summary": "Hi, Spring fans! Happy holidays! If you want to see why the basics of software delivery matter more than ever, this conversation with Randy Schoup connects decades of distributed systems, architecture, and culture to the realities of AI-assisted development today."
     },
     {
       "id": "aef2c6991d41",
@@ -27,33 +45,6 @@
       "category": "Developer Tools",
       "published": "2026-12-24T19:35:18.000Z",
       "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…"
-    },
-    {
-      "id": "9385db998b2e",
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-24T15:58:26.000Z",
-      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5…"
-    },
-    {
-      "id": "c820671ce05e",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-24T15:42:51.000Z",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 517 # Comments: 234"
-    },
-    {
-      "id": "ba8fd74d4c41",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-24T11:23:22.000Z",
-      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 909 # Comments: 1106"
     },
     {
       "id": "c4a69e1d3c43",
@@ -72,15 +63,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-23T20:11:04.000Z",
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
-    },
-    {
-      "id": "026de195031c",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T19:17:45.000Z",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1724 # Comments: 614"
     },
     {
       "id": "a9eac28fbfb8",
@@ -416,15 +398,6 @@
       "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
     },
     {
-      "id": "0801a26dc6be",
-      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
-      "source": "Spring",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-18T00:00:00.000Z",
-      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2026.0.1 Release Train is available today. The release can be found in Maven Central . You can check out the 2026.0.1 release notes for more information ."
-    },
-    {
       "id": "60eecbf2d5b0",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -539,6 +512,33 @@
       "source": "Google DeepMind",
       "category": "AI & LLMs",
       "published": "2026-12-16T20:03:38.000Z",
+      "summary": ""
+    },
+    {
+      "id": "13804f5436e7",
+      "title": "Deprecating webpack support as Next.js moves to Turbopack",
+      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-16T18:00:00.000Z",
+      "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028."
+    },
+    {
+      "id": "f3c823453d69",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-16T17:31:44.000Z",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day."
+    },
+    {
+      "id": "486cd75f8f63",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T16:00:35.000Z",
       "summary": ""
     }
   ]
