@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-25T06:12:08.971Z",
+  "generatedAt": "2026-12-25T13:56:28.725Z",
   "items": [
+    {
+      "id": "30ad5ba73d85",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-25T05:34:38.000Z",
+      "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 965 # Comments: 307"
+    },
     {
       "id": "ed71a8a4f38b",
       "title": "Backdoor in upstream anacron since Dec 2025",
@@ -8,7 +17,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-24T19:48:05.000Z",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 449 # Comments: 121"
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 616 # Comments: 232"
     },
     {
       "id": "aef2c6991d41",
@@ -35,16 +44,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-24T15:42:51.000Z",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 469 # Comments: 214"
-    },
-    {
-      "id": "d259095bd86a",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-24T11:33:09.000Z",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1156 # Comments: 711"
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 517 # Comments: 234"
     },
     {
       "id": "ba8fd74d4c41",
@@ -53,7 +53,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-24T11:23:22.000Z",
-      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 757 # Comments: 1057"
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 909 # Comments: 1106"
     },
     {
       "id": "c4a69e1d3c43",
@@ -80,7 +80,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-23T19:17:45.000Z",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1332 # Comments: 456"
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1724 # Comments: 614"
     },
     {
       "id": "a9eac28fbfb8",
@@ -416,13 +416,13 @@
       "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
     },
     {
-      "id": "40b58c22ca13",
-      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "id": "0801a26dc6be",
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
       "source": "Spring",
       "category": "Frameworks & Languages",
       "published": "2026-12-18T00:00:00.000Z",
-      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 Release Train is available today. The release can be found in Maven Central . You can check out the 2025.1.6 release notes for more information ."
+      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2026.0.1 Release Train is available today. The release can be found in Maven Central . You can check out the 2026.0.1 release notes for more information ."
     },
     {
       "id": "60eecbf2d5b0",
