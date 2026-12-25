@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-24T23:00:12.842Z",
+  "generatedAt": "2026-12-25T06:12:08.971Z",
   "items": [
+    {
+      "id": "ed71a8a4f38b",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-24T19:48:05.000Z",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 449 # Comments: 121"
+    },
     {
       "id": "aef2c6991d41",
       "title": "Automations cron trigger and more in Copilot for JetBrains",
@@ -20,13 +29,22 @@
       "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5…"
     },
     {
+      "id": "c820671ce05e",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-24T15:42:51.000Z",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 469 # Comments: 214"
+    },
+    {
       "id": "d259095bd86a",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-24T11:33:09.000Z",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1025 # Comments: 629"
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1156 # Comments: 711"
     },
     {
       "id": "ba8fd74d4c41",
@@ -35,7 +53,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-24T11:23:22.000Z",
-      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 593 # Comments: 968"
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 757 # Comments: 1057"
     },
     {
       "id": "c4a69e1d3c43",
@@ -62,7 +80,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-23T19:17:45.000Z",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 741 # Comments: 279"
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1332 # Comments: 456"
     },
     {
       "id": "a9eac28fbfb8",
@@ -81,15 +99,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-23T18:30:00.000Z",
       "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse."
-    },
-    {
-      "id": "0157219599a9",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T17:13:48.000Z",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1323 # Comments: 163"
     },
     {
       "id": "47c8b3394061",
@@ -315,15 +324,6 @@
       "category": "Developer Tools",
       "published": "2026-12-21T16:00:00.000Z",
       "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own."
-    },
-    {
-      "id": "ec44997c4b82",
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-21T14:59:51.000Z",
-      "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one's \"brand\"."
     },
     {
       "id": "6c6bf9729b70",
