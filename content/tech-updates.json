@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-26T13:15:26.560Z",
+  "generatedAt": "2026-12-26T21:56:21.327Z",
   "items": [
+    {
+      "id": "7e30ac4b564d",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "source": "GitHub Changelog",
+      "category": "Developer Tools",
+      "published": "2026-12-26T20:43:11.000Z",
+      "summary": "This update expands secret scanning's detection coverage:"
+    },
+    {
+      "id": "a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-26T16:19:19.000Z",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 576 # Comments: 238"
+    },
+    {
+      "id": "b26dd95c8a71",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-26T15:33:02.000Z",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 434 # Comments: 204"
+    },
+    {
+      "id": "76ae0a6247fe",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-26T15:10:46.000Z",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it."
+    },
     {
       "id": "aeb71a124c2a",
       "title": "What’s happening with Project Amber?",
@@ -9,42 +45,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-26T00:00:00.000Z",
       "summary": "An exploration of five experimental Java language features for deconstruction, reconstruction, patterns, and conversion."
-    },
-    {
-      "id": "dee40b7f206d",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-25T21:29:57.000Z",
-      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 579 # Comments: 503"
-    },
-    {
-      "id": "b10eee39ed43",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-25T19:53:20.000Z",
-      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?"
-    },
-    {
-      "id": "eb119aff021b",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-25T18:01:56.000Z",
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1236 # Comments: 438"
-    },
-    {
-      "id": "ff7027e9247b",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-25T13:35:44.000Z",
-      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 687 # Comments: 211"
     },
     {
       "id": "f95efa2fb7d3",
@@ -83,15 +83,6 @@
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
     },
     {
-      "id": "026de195031c",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T19:17:45.000Z",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1963 # Comments: 703"
-    },
-    {
       "id": "a9eac28fbfb8",
       "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
       "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
@@ -108,15 +99,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-23T18:30:00.000Z",
       "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse."
-    },
-    {
-      "id": "0157219599a9",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-23T17:13:48.000Z",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1462 # Comments: 168"
     },
     {
       "id": "47c8b3394061",
@@ -261,15 +243,6 @@
       "category": "Developer Tools",
       "published": "2026-12-21T22:29:48.000Z",
       "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting."
-    },
-    {
-      "id": "bfedcd551ec8",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
-      "source": "GitHub Changelog",
-      "category": "Developer Tools",
-      "published": "2026-12-21T22:00:36.000Z",
-      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot."
     },
     {
       "id": "26bed8ea9052",
@@ -540,6 +513,33 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-17T00:00:00.000Z",
       "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
+    },
+    {
+      "id": "1b0d3f6ab7d7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T20:03:38.000Z",
+      "summary": ""
+    },
+    {
+      "id": "13804f5436e7",
+      "title": "Deprecating webpack support as Next.js moves to Turbopack",
+      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "source": "Next.js",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-16T18:00:00.000Z",
+      "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028."
+    },
+    {
+      "id": "f3c823453d69",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-16T17:31:44.000Z",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day."
     }
   ]
 }
