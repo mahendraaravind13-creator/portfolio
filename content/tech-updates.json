@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-26T06:00:29.409Z",
+  "generatedAt": "2026-12-26T13:15:26.560Z",
   "items": [
+    {
+      "id": "aeb71a124c2a",
+      "title": "What’s happening with Project Amber?",
+      "url": "https://inside.java/2026/12/26/project-amber-whats-happening/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-26T00:00:00.000Z",
+      "summary": "An exploration of five experimental Java language features for deconstruction, reconstruction, patterns, and conversion."
+    },
+    {
+      "id": "dee40b7f206d",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-25T21:29:57.000Z",
+      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 579 # Comments: 503"
+    },
+    {
+      "id": "b10eee39ed43",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-25T19:53:20.000Z",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?"
+    },
     {
       "id": "eb119aff021b",
       "title": "Freenet 1.0",
@@ -8,16 +35,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-25T18:01:56.000Z",
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 889 # Comments: 303"
-    },
-    {
-      "id": "c61199643eed",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-25T14:59:10.000Z",
-      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 546 # Comments: 441"
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1236 # Comments: 438"
     },
     {
       "id": "ff7027e9247b",
@@ -26,7 +44,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-25T13:35:44.000Z",
-      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 614 # Comments: 198"
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 687 # Comments: 211"
     },
     {
       "id": "f95efa2fb7d3",
@@ -65,6 +83,15 @@
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
     },
     {
+      "id": "026de195031c",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-23T19:17:45.000Z",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1963 # Comments: 703"
+    },
+    {
       "id": "a9eac28fbfb8",
       "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
       "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
@@ -81,6 +108,15 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-23T18:30:00.000Z",
       "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse."
+    },
+    {
+      "id": "0157219599a9",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-23T17:13:48.000Z",
+      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1462 # Comments: 168"
     },
     {
       "id": "47c8b3394061",
@@ -389,13 +425,13 @@
       "summary": ""
     },
     {
-      "id": "9920a4e1c7b4",
-      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
-      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "id": "40b58c22ca13",
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
       "source": "Spring",
       "category": "Frameworks & Languages",
       "published": "2026-12-18T00:00:00.000Z",
-      "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
+      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 Release Train is available today. The release can be found in Maven Central . You can check out the 2025.1.6 release notes for more information ."
     },
     {
       "id": "60eecbf2d5b0",
@@ -504,42 +540,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-17T00:00:00.000Z",
       "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
-    },
-    {
-      "id": "1b0d3f6ab7d7",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T20:03:38.000Z",
-      "summary": ""
-    },
-    {
-      "id": "13804f5436e7",
-      "title": "Deprecating webpack support as Next.js moves to Turbopack",
-      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
-      "source": "Next.js",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-16T18:00:00.000Z",
-      "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028."
-    },
-    {
-      "id": "f3c823453d69",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-16T17:31:44.000Z",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day."
-    },
-    {
-      "id": "486cd75f8f63",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T16:00:35.000Z",
-      "summary": ""
     }
   ]
 }
