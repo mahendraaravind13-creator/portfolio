@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:53:08.258Z",
+  "generatedAt": "2026-12-27T13:27:21.351Z",
   "items": [
     {
       "id": "7e30ac4b564d",
@@ -17,16 +17,16 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-26T16:19:19.000Z",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 915 # Comments: 371"
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1089 # Comments: 426"
     },
     {
-      "id": "76ae0a6247fe",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
+      "id": "c0e7367c6d10",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-26T15:10:46.000Z",
-      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it."
+      "published": "2026-12-26T14:51:39.000Z",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 420 # Comments: 422"
     },
     {
       "id": "aeb71a124c2a",
