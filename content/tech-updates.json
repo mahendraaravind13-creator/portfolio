@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-27T13:27:21.351Z",
+  "generatedAt": "2026-12-27T22:22:18.019Z",
   "items": [
+    {
+      "id": "7ae5d5093d75",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-27T14:50:31.000Z",
+      "summary": ""
+    },
+    {
+      "id": "5aa090991dff",
+      "title": "Modernising speed.python.org",
+      "url": "https://blog.python.org/2026/12/spe-refresh/",
+      "source": "Python",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-27T00:00:00.000Z",
+      "summary": "What happened to the benchmark results on the Python Speed Center homepage?"
+    },
     {
       "id": "7e30ac4b564d",
       "title": "Secret scanning adds Anthropic and Baseten detectors",
@@ -9,24 +27,6 @@
       "category": "Developer Tools",
       "published": "2026-12-26T20:43:11.000Z",
       "summary": "This update expands secret scanning's detection coverage:"
-    },
-    {
-      "id": "a9af9ae6594c",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-26T16:19:19.000Z",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1089 # Comments: 426"
-    },
-    {
-      "id": "c0e7367c6d10",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-26T14:51:39.000Z",
-      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 420 # Comments: 422"
     },
     {
       "id": "aeb71a124c2a",
