@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:56:21.327Z",
+  "generatedAt": "2026-12-27T05:53:08.258Z",
   "items": [
     {
       "id": "7e30ac4b564d",
@@ -17,16 +17,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-26T16:19:19.000Z",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 576 # Comments: 238"
-    },
-    {
-      "id": "b26dd95c8a71",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-26T15:33:02.000Z",
-      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 434 # Comments: 204"
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 915 # Comments: 371"
     },
     {
       "id": "76ae0a6247fe",
@@ -398,13 +389,13 @@
       "summary": ""
     },
     {
-      "id": "40b58c22ca13",
-      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "id": "9920a4e1c7b4",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
       "source": "Spring",
       "category": "Frameworks & Languages",
       "published": "2026-12-18T00:00:00.000Z",
-      "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 Release Train is available today. The release can be found in Maven Central . You can check out the 2025.1.6 release notes for more information ."
+      "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
     },
     {
       "id": "60eecbf2d5b0",
@@ -540,6 +531,15 @@
       "category": "Developer Tools",
       "published": "2026-12-16T17:31:44.000Z",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day."
+    },
+    {
+      "id": "486cd75f8f63",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T16:00:35.000Z",
+      "summary": ""
     }
   ]
 }
