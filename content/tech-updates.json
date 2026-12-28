@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-27T22:22:18.019Z",
+  "generatedAt": "2026-12-28T06:46:21.123Z",
   "items": [
+    {
+      "id": "5837efec41d7",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-28T02:32:15.000Z",
+      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 863 # Comments: 237"
+    },
+    {
+      "id": "fe36ca785f5b",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-27T16:51:00.000Z",
+      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 536 # Comments: 95"
+    },
+    {
+      "id": "df8609354b33",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-27T15:02:38.000Z",
+      "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1327 # Comments: 583"
+    },
     {
       "id": "7ae5d5093d75",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -9,6 +36,24 @@
       "category": "AI & LLMs",
       "published": "2026-12-27T14:50:31.000Z",
       "summary": ""
+    },
+    {
+      "id": "9544241178be",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-27T11:10:56.000Z",
+      "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 589 # Comments: 176"
+    },
+    {
+      "id": "dce70eec8a1d",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-27T10:13:54.000Z",
+      "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 492 # Comments: 195"
     },
     {
       "id": "5aa090991dff",
@@ -494,51 +539,6 @@
       "source": "Hugging Face",
       "category": "AI & LLMs",
       "published": "2026-12-17T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "f07d6205f409",
-      "title": "Episode 78 “AI Transformation Strategies” [I/O]",
-      "url": "https://inside.java/podcast/78/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
-    },
-    {
-      "id": "1b0d3f6ab7d7",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T20:03:38.000Z",
-      "summary": ""
-    },
-    {
-      "id": "13804f5436e7",
-      "title": "Deprecating webpack support as Next.js moves to Turbopack",
-      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
-      "source": "Next.js",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-16T18:00:00.000Z",
-      "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028."
-    },
-    {
-      "id": "f3c823453d69",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-16T17:31:44.000Z",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day."
-    },
-    {
-      "id": "486cd75f8f63",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "category": "AI & LLMs",
-      "published": "2026-12-16T16:00:35.000Z",
       "summary": ""
     }
   ]
