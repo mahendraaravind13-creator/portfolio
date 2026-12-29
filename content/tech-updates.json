@@ -1,59 +1,41 @@
 {
-  "generatedAt": "2026-12-29T07:15:45.612Z",
+  "generatedAt": "2026-12-29T20:02:16.833Z",
   "items": [
     {
-      "id": "6d30b833ec75",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-28T20:36:56.000Z",
-      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 884 # Comments: 305"
+      "id": "a2a1b4eb5669",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-29T16:00:00.000Z",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge."
     },
     {
-      "id": "4534ed39f70b",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-28T20:36:07.000Z",
-      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1558 # Comments: 341"
+      "id": "17a126bdef40",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-29T15:00:00.000Z",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
     },
     {
-      "id": "b558230ee69f",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-28T20:16:25.000Z",
-      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 741 # Comments: 355"
+      "id": "8f5e311dbe36",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-29T15:00:00.000Z",
+      "summary": "Here are Google’s latest AI updates from December 2026"
     },
     {
-      "id": "e2333778a880",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-28T19:51:59.000Z",
-      "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 479 # Comments: 246"
-    },
-    {
-      "id": "4c5082050828",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-28T19:39:32.000Z",
-      "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 402 # Comments: 121"
-    },
-    {
-      "id": "919cf138cf12",
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-28T17:00:54.000Z",
-      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 533 # Comments: 137"
+      "id": "a60802f3d960",
+      "title": "Episode 79 “String Templates Are Hard” [AtA]",
+      "url": "https://inside.java/podcast/79/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-29T00:00:00.000Z",
+      "summary": "An exploration of the surprisingly complex challenges of introducing a usable, safe, powerful, and performant string templating mechanism"
     },
     {
       "id": "4489be778a72",
@@ -470,15 +452,6 @@
       "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the…"
     },
     {
-      "id": "60eecbf2d5b0",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-17T23:34:10.000Z",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
-    },
-    {
       "id": "64da6f56eca4",
       "title": "Announcing TypeScript 7.1",
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
@@ -533,13 +506,40 @@
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
     },
     {
-      "id": "839530fbda48",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI",
+      "id": "84fd84ed2c74",
+      "title": "Docker Sandboxes Now Come with Built-in Inference",
+      "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-17T16:30:00.000Z",
+      "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage."
+    },
+    {
+      "id": "2521eacaea28",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
       "category": "AI & LLMs",
-      "published": "2026-12-17T17:00:00.000Z",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "f07d6205f409",
+      "title": "Episode 78 “AI Transformation Strategies” [I/O]",
+      "url": "https://inside.java/podcast/78/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
+    },
+    {
+      "id": "1b0d3f6ab7d7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "AI & LLMs",
+      "published": "2026-12-16T20:03:38.000Z",
+      "summary": ""
     }
   ]
 }
