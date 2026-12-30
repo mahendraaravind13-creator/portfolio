@@ -1,32 +1,23 @@
 {
-  "generatedAt": "2026-12-30T06:38:51.983Z",
+  "generatedAt": "2026-12-30T23:31:28.492Z",
   "items": [
     {
-      "id": "a94292768676",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-29T22:09:08.000Z",
-      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 455 # Comments: 320"
+      "id": "b4293efcbee0",
+      "title": "6 Best Tools to Pair with Claude Code",
+      "url": "https://www.docker.com/blog/best-tools-claude-code/",
+      "source": "Docker",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-30T16:00:00.000Z",
+      "summary": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage."
     },
     {
-      "id": "81e160dd4034",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-29T20:50:58.000Z",
-      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook?"
-    },
-    {
-      "id": "8aff43deddca",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-29T20:01:30.000Z",
-      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 961 # Comments: 394"
+      "id": "38fd1b18e825",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub",
+      "category": "Developer Tools",
+      "published": "2026-12-30T16:00:00.000Z",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork."
     },
     {
       "id": "dcafcb9d6138",
@@ -38,15 +29,6 @@
       "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck."
     },
     {
-      "id": "9d770bc14e48",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-29T16:56:17.000Z",
-      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 652 # Comments: 274"
-    },
-    {
       "id": "a2a1b4eb5669",
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
@@ -54,15 +36,6 @@
       "category": "Developer Tools",
       "published": "2026-12-29T16:00:00.000Z",
       "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge."
-    },
-    {
-      "id": "ba1488b8e819",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-29T15:45:09.000Z",
-      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 495 # Comments: 124"
     },
     {
       "id": "17a126bdef40",
@@ -81,15 +54,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-29T15:00:00.000Z",
       "summary": "Here are Google’s latest AI updates from December 2026"
-    },
-    {
-      "id": "4079601c7c4d",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-29T14:16:35.000Z",
-      "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1621 # Comments: 809"
     },
     {
       "id": "a60802f3d960",
@@ -488,15 +452,6 @@
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
     },
     {
-      "id": "d5a31a414001",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "source": "GitHub",
-      "category": "Developer Tools",
-      "published": "2026-12-18T16:00:00.000Z",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries."
-    },
-    {
       "id": "2bce7c1a0227",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -540,6 +495,51 @@
       "category": "AI & LLMs",
       "published": "2026-12-17T19:24:18.000Z",
       "summary": ""
+    },
+    {
+      "id": "691ed60d01a6",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-17T18:30:00.000Z",
+      "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod."
+    },
+    {
+      "id": "f4110be563fa",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:52:43.000Z",
+      "summary": ""
+    },
+    {
+      "id": "68b223ca4c39",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:00:00.000Z",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+    },
+    {
+      "id": "2521eacaea28",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "id": "f07d6205f409",
+      "title": "Episode 78 “AI Transformation Strategies” [I/O]",
+      "url": "https://inside.java/podcast/78/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
     }
   ]
 }
