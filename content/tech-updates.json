@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-30T23:31:28.492Z",
+  "generatedAt": "2026-12-31T06:33:04.549Z",
   "items": [
+    {
+      "id": "b3d738b4e099",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-30T22:47:32.000Z",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 479 # Comments: 316"
+    },
+    {
+      "id": "b0b7249c7416",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-30T16:50:14.000Z",
+      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1059 # Comments: 489"
+    },
+    {
+      "id": "067a916093b3",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-30T16:38:29.000Z",
+      "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 911 # Comments: 194"
+    },
+    {
+      "id": "6396aec831b3",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-30T16:34:35.000Z",
+      "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 482 # Comments: 147"
+    },
     {
       "id": "b4293efcbee0",
       "title": "6 Best Tools to Pair with Claude Code",
@@ -63,6 +99,15 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-29T00:00:00.000Z",
       "summary": "An exploration of the surprisingly complex challenges of introducing a usable, safe, powerful, and performant string templating mechanism"
+    },
+    {
+      "id": "5128115ea759",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-28T16:44:20.000Z",
+      "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS."
     },
     {
       "id": "4489be778a72",
@@ -495,51 +540,6 @@
       "category": "AI & LLMs",
       "published": "2026-12-17T19:24:18.000Z",
       "summary": ""
-    },
-    {
-      "id": "691ed60d01a6",
-      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-      "source": "Kubernetes",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-17T18:30:00.000Z",
-      "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod."
-    },
-    {
-      "id": "f4110be563fa",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-17T17:52:43.000Z",
-      "summary": ""
-    },
-    {
-      "id": "68b223ca4c39",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "category": "AI & LLMs",
-      "published": "2026-12-17T17:00:00.000Z",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
-    },
-    {
-      "id": "2521eacaea28",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "id": "f07d6205f409",
-      "title": "Episode 78 “AI Transformation Strategies” [I/O]",
-      "url": "https://inside.java/podcast/78/",
-      "source": "Java (Inside Java)",
-      "category": "Frameworks & Languages",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
     }
   ]
 }
