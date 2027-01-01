@@ -1,23 +1,32 @@
 {
-  "generatedAt": "2027-01-01T07:02:08.688Z",
+  "generatedAt": "2027-01-01T19:56:33.374Z",
   "items": [
     {
-      "id": "4c6ab9431c9c",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "id": "a6a0e07060c5",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-31T22:33:02.000Z",
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA."
+      "published": "2027-01-01T12:46:10.000Z",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 703 # Comments: 147"
     },
     {
-      "id": "bf63ea3e0bc6",
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
+      "id": "7f856eaa3582",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-31T20:43:39.000Z",
-      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 894 # Comments: 636"
+      "published": "2027-01-01T05:54:22.000Z",
+      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 546 # Comments: 190"
+    },
+    {
+      "id": "89121f33ffdf",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-31T19:19:02.000Z",
+      "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 997 # Comments: 214"
     },
     {
       "id": "90f724a692a3",
@@ -26,7 +35,7 @@
       "source": "Hacker News (top)",
       "category": "Industry",
       "published": "2026-12-31T18:35:42.000Z",
-      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 773 # Comments: 184"
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1040 # Comments: 261"
     },
     {
       "id": "98d08cb6daef",
@@ -38,13 +47,13 @@
       "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing."
     },
     {
-      "id": "30ad3e9051d1",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-31T16:22:24.000Z",
-      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl..."
+      "id": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-31T00:00:00.000Z",
+      "summary": ""
     },
     {
       "id": "2bfb40794118",
@@ -72,15 +81,6 @@
       "category": "Developer Tools",
       "published": "2026-12-30T16:00:00.000Z",
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork."
-    },
-    {
-      "id": "5ad9c8e16bd3",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-30T00:00:00.000Z",
-      "summary": ""
     },
     {
       "id": "dcafcb9d6138",
