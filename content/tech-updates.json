@@ -1,23 +1,50 @@
 {
-  "generatedAt": "2026-12-31T19:55:27.619Z",
+  "generatedAt": "2027-01-01T07:02:08.688Z",
   "items": [
     {
-      "id": "4ec137916908",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "id": "4c6ab9431c9c",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-31T15:01:25.000Z",
-      "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1051 # Comments: 377"
+      "published": "2026-12-31T22:33:02.000Z",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA."
     },
     {
-      "id": "b261d60ae7cd",
-      "title": "Tell HN: Happy New Year",
-      "url": "https://news.ycombinator.com/item?id=51130763",
+      "id": "bf63ea3e0bc6",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
       "source": "Hacker News (top)",
       "category": "Industry",
-      "published": "2026-12-31T10:11:24.000Z",
-      "summary": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 564 # Comments: 209"
+      "published": "2026-12-31T20:43:39.000Z",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 894 # Comments: 636"
+    },
+    {
+      "id": "90f724a692a3",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-31T18:35:42.000Z",
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 773 # Comments: 184"
+    },
+    {
+      "id": "98d08cb6daef",
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "source": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "published": "2026-12-31T18:30:00.000Z",
+      "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing."
+    },
+    {
+      "id": "30ad3e9051d1",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News (top)",
+      "category": "Industry",
+      "published": "2026-12-31T16:22:24.000Z",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl..."
     },
     {
       "id": "2bfb40794118",
@@ -27,15 +54,6 @@
       "category": "Frameworks & Languages",
       "published": "2026-12-31T00:00:00.000Z",
       "summary": "Hi, Spring and Kotlin fans! If you’ve been wondering how one codebase can reach Android, iOS, desktop, web, and even more, this is the conversation to listen to."
-    },
-    {
-      "id": "b3d738b4e099",
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-30T22:47:32.000Z",
-      "summary": "https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 692 # Comments: 431"
     },
     {
       "id": "b4293efcbee0",
@@ -522,24 +540,6 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-17T19:30:00.000Z",
       "summary": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files."
-    },
-    {
-      "id": "826ff95d406e",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
-      "category": "AI & LLMs",
-      "published": "2026-12-17T19:24:18.000Z",
-      "summary": ""
-    },
-    {
-      "id": "691ed60d01a6",
-      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-      "source": "Kubernetes",
-      "category": "Cloud & DevOps",
-      "published": "2026-12-17T18:30:00.000Z",
-      "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod."
     }
   ]
 }
