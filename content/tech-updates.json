@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2027-01-01T19:56:33.374Z",
+  "generatedAt": "2027-01-02T06:32:36.491Z",
   "items": [
-    {
-      "id": "a6a0e07060c5",
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2027-01-01T12:46:10.000Z",
-      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 703 # Comments: 147"
-    },
-    {
-      "id": "7f856eaa3582",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2027-01-01T05:54:22.000Z",
-      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 546 # Comments: 190"
-    },
-    {
-      "id": "89121f33ffdf",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-31T19:19:02.000Z",
-      "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 997 # Comments: 214"
-    },
-    {
-      "id": "90f724a692a3",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News (top)",
-      "category": "Industry",
-      "published": "2026-12-31T18:35:42.000Z",
-      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1040 # Comments: 261"
-    },
     {
       "id": "98d08cb6daef",
       "title": "Kubernetes v1.38: Reporting Node Drain Progress",
@@ -540,6 +504,42 @@
       "category": "Cloud & DevOps",
       "published": "2026-12-17T19:30:00.000Z",
       "summary": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files."
+    },
+    {
+      "id": "826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T19:24:18.000Z",
+      "summary": ""
+    },
+    {
+      "id": "f4110be563fa",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:52:43.000Z",
+      "summary": ""
+    },
+    {
+      "id": "68b223ca4c39",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "AI & LLMs",
+      "published": "2026-12-17T17:00:00.000Z",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+    },
+    {
+      "id": "f07d6205f409",
+      "title": "Episode 78 “AI Transformation Strategies” [I/O]",
+      "url": "https://inside.java/podcast/78/",
+      "source": "Java (Inside Java)",
+      "category": "Frameworks & Languages",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities"
     }
   ]
 }
